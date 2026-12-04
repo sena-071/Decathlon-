@@ -1,4 +1,4 @@
-# Caméléon — mise en production
+# Caméléon : mise en production
 
 Le site (`cameleon/`) et son conseiller IA sont servis par une seule application
 Python (FastAPI + uvicorn), placée derrière Caddy qui gère le HTTPS.
@@ -53,7 +53,7 @@ ou nginx (avec `proxy_buffering off;` sur `/api/chat` pour le flux).
 ## Fiche adaptée (niveau 4 du défi)
 
 Sous la présentation de chaque produit, la section « Lue pour vous » réécrit la
-fiche selon le niveau (débutant ou expert) et l'usage choisi, en trois blocs :
+fiche selon le niveau (débutant, intermédiaire ou expert) et l'usage choisi, en trois blocs :
 **L'essentiel**, **Bénéfices en pratique** (débutant) ou **Fiche technique**
 (expert), et **Avis pertinents**.
 
@@ -86,8 +86,11 @@ produit et reconstruisez l'image.
 ## Sans compte
 
 Le site n'a ni compte ni connexion. La fiche adaptée et le conseiller sont
-ouverts à tous. Le niveau choisi (débutant / expert) reste dans le navigateur, et
-le serveur ne dépose aucun cookie. Les limites de débit s'appliquent par adresse
+ouverts à tous. Le niveau (débutant / intermédiaire / expert) reste dans le
+navigateur. Le serveur ne dépose aucun cookie ; côté navigateur, un bandeau
+demande l'accord avant d'écrire les deux cookies du site (`cameleon_consent`,
+`cameleon_profil`), qui servent à estimer le niveau et ne sont jamais lus par le
+serveur. Les limites de débit s'appliquent par adresse
 IP, qui n'apparaît dans les journaux que sous forme d'empreinte. Compléter les
 mentions entre crochets de `cameleon/confidentialite.html` (responsable,
 contact, hébergeur).
@@ -170,7 +173,7 @@ python3 -m venv .venv && .venv/bin/pip install -r backend/requirements-dev.txt
 .venv/bin/python -m pytest backend/tests -q
 ```
 
-26 tests, Groq simulé (aucun appel réel). Ils couvrent :
+27 tests, Groq simulé (aucun appel réel). Ils couvrent :
 
 - fichiers statiques, cache et en-têtes ;
 - accès à `.env` refusé ;
@@ -179,7 +182,7 @@ python3 -m venv .venv && .venv/bin/pip install -r backend/requirements-dev.txt
 - origine refusée, format et taille de la requête, limite de débit ;
 - historique tronqué ;
 - fiche adaptée : deux vues, retrait des chiffres inventés, cache, refus, classement des avis indépendant de la note ;
-- IA ouverte sans compte, aucun cookie, routes de compte absentes ;
+- IA ouverte sans compte, aucun cookie posé par le serveur, routes de compte absentes ;
 - configuration de production obligatoire.
 
 ## Développement local
