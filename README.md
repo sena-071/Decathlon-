@@ -1,6 +1,6 @@
 # Caméléon
 
-Notre projet pour le défi Decathlon Digital « Description produit Caméléon », Nuit de l'Info 2026 (équipe 100% Vanill).
+Notre projet pour le défi Decathlon Digital « Description produit Caméléon », Nuit de l'Info 2026 (équipe Let's code).
 
 Site en ligne : https://decathlon-cameleon.vercel.app
 
