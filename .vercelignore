@@ -15,3 +15,4 @@ assets/
 Dockerfile
 docker-compose.yml
 .vscode/
+.env.local

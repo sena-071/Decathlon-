@@ -7,3 +7,5 @@ cameleon.bak-*/
 state/
 backend.bak-*/
 .vscode/
+.vercel
+.env*

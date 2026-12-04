@@ -6600,5 +6600,463 @@
    ]
   },
   "model": "openai/gpt-oss-120b"
+ },
+ "socks|racquetball|39211d60bc84|3fb9ba1e0c|e8697dfe": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d'Artengo sont conçues pour le joueur de tennis débutant, offrant confort et protection grâce à du coton et des renforts.",
+   "expert": "Chaussettes tige haute en coton (79 %) avec élasthanne, polyamide et polyester, poids 0.112 kg, zone renforcée talon/pointes, bouclette anti‑frottement, intensité faible, testées laboratoire et terrain."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Sécher à basse température, sinon rétrécissement possible.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage 40 °C.",
+    "usage": false
+   },
+   {
+    "texte": "Les chaussettes fines peuvent laisser froid aux pieds en hiver sur courts extérieurs durs.",
+    "usage": true
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de nombreux déplacements rapides sur le court de racquetball."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "bouclette, coton",
+    "effet": "Les zones bouclées sous le talon et la plante réduisent les frottements, évitant ampoules pendant les matchs intenses."
+   },
+   {
+    "titre": "Bon maintien",
+    "caracteristique": "tige haute, élasticité élasthanne",
+    "effet": "La chaussette épouse le pied, offrant stabilité lors des changements de direction rapides en racquetball."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Tissu plus épais renforçant la résistance et le confort aux points de frottement."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique assurant élasticité et maintien du pied."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet, évite les frottements de la tige"
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté, mais moins isolante en froid"
+     },
+     {
+      "element": "Intensité",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Convient aux entraînements légers"
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Produit léger à porter"
+     }
+    ]
+   },
+   {
+    "groupe": "Composition",
+    "lignes": [
+     {
+      "element": "Coton",
+      "valeur": "79 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort et respirabilité"
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Élasticité"
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforcement"
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Durabilité"
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40 °C",
+      "condition": "température maximale de lavage 40 °C",
+      "compatibilite": "",
+      "implication": "Préserve les fibres"
+     },
+     {
+      "element": "Séchage",
+      "valeur": "basse température, séchoir possible",
+      "condition": "température maximale de l’air évacué 60 °C",
+      "compatibilite": "",
+      "implication": "Évite rétrécissement"
+     },
+     {
+      "element": "Nettoyage à sec",
+      "valeur": "non recommandé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Utiliser lavage classique"
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles et Coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture de la plupart des pieds"
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix esthétique"
+     }
+    ]
+   },
+   {
+    "groupe": "Prix et Garantie",
+    "lignes": [
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Produit économique"
+     },
+     {
+      "element": "Garantie",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture en cas de défaut"
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Conformité aux exigences de durabilité"
+     },
+     {
+      "element": "Terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Performance confirmée en pratique"
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "épaisseur en mm précise",
+   "indice de compression",
+   "résistance à la traction"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "Pas d'ampoule, talon renforcé, rassure débutant tennis",
+      "criteres": {
+       "utilite": 3,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S06",
+      "texte": "Je chausse du 44, prises en 43/46 : taille parfaitement.",
+      "note": 5.0,
+      "date": "2026-10-19",
+      "auteur": "Damien L.",
+      "fictif": true,
+      "pourquoi": "Taille adaptée, utile pour choisir la bonne pointure",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Indique amorti mais glissement, aide à choisir",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S04",
+      "texte": "Pour le padel deux fois par semaine, c'est correct : bon maintien, et la bouclette sous le pied amortit un peu sur le sol dur.",
+      "note": 4.0,
+      "date": "2026-08-25",
+      "auteur": "Sofia M.",
+      "fictif": true,
+      "pourquoi": "Bon maintien, bouclette amortit sur sol dur",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S07",
+      "texte": "Taille un peu petit : je fais du 42, prises en 39/42, c'est serré aux orteils. Prenez la taille au-dessus si vous êtes en haut de la fourchette.",
+      "note": 4.0,
+      "date": "2026-09-02",
+      "auteur": "Mélanie T.",
+      "fictif": true,
+      "pourquoi": "Taille petite, conseille de prendre taille au-dessus",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 1
+      }
+     },
+     {
+      "id": "S11",
+      "texte": "Mon fils de 10 ans les porte pour le tennis à l'école : confortables, il ne se plaint plus de ses pieds.",
+      "note": 5.0,
+      "date": "2026-09-30",
+      "auteur": "Caroline F.",
+      "fictif": true,
+      "pourquoi": "Confort pour enfant, utile pour choisir taille junior",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 1
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Mentionne glissement, point à surveiller en fentes",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S03",
+      "texte": "Joueur de club, 4 entraînements par semaine sur terre battue : le coton reste humide après une heure et j'ai des ampoules sur les longs matchs. Pour cette intensité, je préfère des chaussettes techniques.",
+      "note": 3.0,
+      "date": "2026-09-17",
+      "auteur": "Antoine R.",
+      "fictif": true,
+      "pourquoi": "Inadapté à intensité élevée, humidité",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 1
+      }
+     },
+     {
+      "id": "S10",
+      "texte": "Trou au niveau du gros orteil après 2 mois, à raison de 3 séances par semaine.",
+      "note": 1.0,
+      "date": "2026-06-14",
+      "auteur": "Samuel D.",
+      "fictif": true,
+      "pourquoi": "Défaut de résistance après 2 mois d’usage",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 1
+      }
+     },
+     {
+      "id": "S06",
+      "texte": "Je chausse du 44, prises en 43/46 : taille parfaitement.",
+      "note": 5.0,
+      "date": "2026-10-19",
+      "auteur": "Damien L.",
+      "fictif": true,
+      "pourquoi": "Confirme bon ajustement pour grande taille",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "Renfort talon efficace",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S04",
+      "texte": "Pour le padel deux fois par semaine, c'est correct : bon maintien, et la bouclette sous le pied amortit un peu sur le sol dur.",
+      "note": 4.0,
+      "date": "2026-08-25",
+      "auteur": "Sofia M.",
+      "fictif": true,
+      "pourquoi": "Appréciation du confort sur padel",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "Bonne tenue du talon renforcé, aucune ampoule",
+     "ids": [
+      "S01"
+     ]
+    },
+    {
+     "texte": "Confort et bonne taille pour grands pieds",
+     "ids": [
+      "S06"
+     ]
+    },
+    {
+     "texte": "Bouclette amortit sur sol dur",
+     "ids": [
+      "S04"
+     ]
+    },
+    {
+     "texte": "Entretien simple, lavage délicat",
+     "ids": [
+      "S12"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "Glissement dans la chaussure pendant les fentes",
+     "ids": [
+      "S09"
+     ]
+    },
+    {
+     "texte": "Humidité du coton et ampoules en intensité élevée",
+     "ids": [
+      "S03"
+     ]
+    },
+    {
+     "texte": "Rétrécissement au sèche‑linge à haute température",
+     "ids": [
+      "S12"
+     ]
+    },
+    {
+     "texte": "Dégradation couleur et perte de bouclette après lavages répétés",
+     "ids": [
+      "S05"
+     ]
+    },
+    {
+     "texte": "Trou au gros orteil après 2 mois",
+     "ids": [
+      "S10"
+     ]
+    }
+   ],
+   "desaccords": [
+    {
+     "texte": "Qualité perçue : certains la jugent excellente, d’autres la trouvent peu durable",
+     "ids": [
+      "S13",
+      "S05"
+     ]
+    },
+    {
+     "texte": "Ajustement de taille : certains trouvent la taille parfaite, d’autres la jugent petite",
+     "ids": [
+      "S06",
+      "S07"
+     ]
+    }
+   ]
+  },
+  "model": "openai/gpt-oss-120b"
  }
 }
