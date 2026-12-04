@@ -1,0 +1,130 @@
+[
+ {
+  "id": "G01",
+  "note": 5,
+  "date": "2026-10-12",
+  "auteur": "Inès B.",
+  "texte": "Mon premier vélo à cintre route, je venais du VTC. Les trois premières sorties, la position surprend, puis on s'y fait. Les freins à disque hydrauliques rassurent beaucoup dans les descentes de chemin : on freine fort avec un seul doigt.",
+  "fictif": true
+ },
+ {
+  "id": "G02",
+  "note": 5,
+  "date": "2026-11-02",
+  "auteur": "Marc T.",
+  "texte": "Super vélo, très beau, je recommande !",
+  "fictif": true
+ },
+ {
+  "id": "G03",
+  "note": 4,
+  "date": "2026-09-21",
+  "auteur": "Romain L.",
+  "texte": "Monté en tubeless dès la réception avec les Touareg 45, 2,4 bars à l'avant pour 72 kg. Le mono plateau 40 avec la cassette 11/44 suffit partout, sauf chargé dans des rampes à plus de 12 % : là il manque un rapport. Sur terrain roulant, rien à redire.",
+  "fictif": true
+ },
+ {
+  "id": "G04",
+  "note": 3,
+  "date": "2026-08-30",
+  "auteur": "Hélène P.",
+  "texte": "Bikepacking de 4 jours, sacoches sur les inserts de fourche et grosse sacoche de selle. Avec moi, on arrivait à 104 kg : proche de la limite de 110 kg, je ne conseille pas d'aller au-delà. Le cadre alu reste ferme sur les longues journées, j'ai fini avec des fourmis dans les mains.",
+  "fictif": true
+ },
+ {
+  "id": "G05",
+  "note": 5,
+  "date": "2026-11-18",
+  "auteur": "Kevin D.",
+  "texte": "Livré rapidement, bien emballé.",
+  "fictif": true
+ },
+ {
+  "id": "G06",
+  "note": 4,
+  "date": "2026-10-03",
+  "auteur": "Sami K.",
+  "texte": "1,78 m, pris en M sur les conseils du vendeur : bonne position dès le départ. Il est plus lourd que je l'imaginais quand on le porte dans l'escalier, mais une fois dessus on ne le sent pas.",
+  "fictif": true
+ },
+ {
+  "id": "G07",
+  "note": 2,
+  "date": "2026-07-14",
+  "auteur": "Paul V.",
+  "texte": "Freins à régler après 200 km, le disque arrière frottait. L'atelier du magasin l'a réglé gratuitement et depuis plus aucun souci, mais c'est décevant sur un vélo neuf.",
+  "fictif": true
+ },
+ {
+  "id": "G08",
+  "note": 5,
+  "date": "2026-09-05",
+  "auteur": "Thomas G.",
+  "texte": "Je viens d'un gravel en 2x10 : le 1x12 simplifie vraiment la vie. Seul défaut, les écarts entre pignons sont grands sur le plat en groupe vers 28-30 km/h, on cherche le bon rapport. La fourche carbone filtre bien les vibrations.",
+  "fictif": true
+ },
+ {
+  "id": "G09",
+  "note": 4,
+  "date": "2026-10-27",
+  "auteur": "Claire M.",
+  "texte": "Vélotaf 15 km par jour plus les sorties du week-end. Garde-boue et porte-bagage montés sans difficulté grâce aux fixations prévues. Les pneus de 45 sont un peu lents sur route lisse, je pense passer plus fin pour la route.",
+  "fictif": true
+ },
+ {
+  "id": "G10",
+  "note": 1,
+  "date": "2026-11-09",
+  "auteur": "Laurent F.",
+  "texte": "Déçu : la peinture beige se salit très vite dans la boue et garde les marques.",
+  "fictif": true
+ },
+ {
+  "id": "G11",
+  "note": 5,
+  "date": "2026-06-22",
+  "auteur": "Nadia R.",
+  "texte": "Rapport qualité-prix imbattable.",
+  "fictif": true
+ },
+ {
+  "id": "G12",
+  "note": 4,
+  "date": "2026-08-11",
+  "auteur": "Yanis C.",
+  "texte": "Passé en pneus de 50, comme annoncé c'est accepté. Par temps sec aucun problème ; dans la boue collante, la marge à l'arrière devient faible et ça bourre un peu.",
+  "fictif": true
+ },
+ {
+  "id": "G13",
+  "note": 3,
+  "date": "2026-10-15",
+  "auteur": "Julie S.",
+  "texte": "Pour une débutante, je trouve la position assez allongée : j'ai fait remonter la potence en magasin. Je ne savais pas ce qu'était le tubeless, une explication plus claire à la livraison aiderait.",
+  "fictif": true
+ },
+ {
+  "id": "G14",
+  "note": 5,
+  "date": "2026-05-30",
+  "auteur": "Bruno E.",
+  "texte": "Environ 1000 km par mois depuis 6 mois : aucune casse, seulement la chaîne changée. Vélo fiable.",
+  "fictif": true
+ },
+ {
+  "id": "G15",
+  "note": 4,
+  "date": "2026-09-28",
+  "auteur": "Léa N.",
+  "texte": "Freins très puissants mais sensibles au début, il faut apprendre à doser. Après une sortie on s'habitue et on ne veut plus revenir aux patins.",
+  "fictif": true
+ },
+ {
+  "id": "G16",
+  "note": 5,
+  "date": "2026-11-21",
+  "auteur": "Alex H.",
+  "texte": "Top.",
+  "fictif": true
+ }
+]

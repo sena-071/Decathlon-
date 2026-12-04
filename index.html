@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eef1f8"><meta name="description" content="Motion Lab — une nouvelle façon d'explorer le sport."><title>DECATHLON — Motion Lab</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="header">
+ <a class="brand" href="#" aria-label="Accueil Decathlon Motion Lab"><span class="brand-mark">D</span><b>DECATHLON</b><span class="brand-divider"></span><small>motion<span>lab</span></small></a>
+ <nav><a href="#studio" class="active">Le Studio</a><a href="#collection">Collection</a><a href="#concept">Notre concept</a></nav>
+ <div class="header-actions"><button class="icon-btn" id="searchBtn" aria-label="Rechercher"><svg><use href="#search"/></svg></button><button class="icon-btn" id="favoritesBtn" aria-label="Favoris"><svg><use href="#heart"/></svg></button><button class="bag-btn" id="cartBtn" aria-label="Panier"><svg><use href="#bag"/></svg><span id="cartCount">0</span></button></div>
+</header>
+<main id="studio">
+ <div class="breadcrumb">Accueil <span>/</span> Homme <span>/</span> Running <span>/</span> <b>Motion Lab</b></div>
+ <section class="intro"><div><div class="eyebrow"><span class="pulse"></span> L’EXPÉRIENCE SHOPPING RÉINVENTÉE</div><h1>FAITES DU SPORT.<br><em>À VOTRE IMAGE.</em></h1></div><div class="intro-right"><span class="edition">ÉDITION NUIT DE L’INFO 2026</span><p>Changez de couleur. Changez d’énergie.<br>Sans quitter votre terrain de jeu.</p><a href="#collection">Explorer la collection <span>↘</span></a></div></section>
+ <div class="studio-layout">
+   <section class="stage" aria-label="Studio de personnalisation">
+     <div class="stage-top"><span class="live"><i></i> STUDIO INTERACTIF</span><span id="stageIndex">01 / 03</span></div>
+     <div class="stage-word" id="stageWord">RUN.</div>
+     <div class="ribbons"><i></i><i></i><i></i></div>
+     <div class="floor"></div>
+     <div class="model-wrap" id="modelWrap" role="button" tabindex="0" aria-label="Changer la couleur du mannequin"><img id="model" src="assets/model-blue.webp" alt="Mannequin portant le T-shirt Run Motion bleu"><span class="model-hint"><span>✦</span> CLIQUEZ POUR CHANGER</span></div>
+     <div id="prevCard" class="side-card left-card"></div><div id="nextCard" class="side-card right-card"></div>
+     <div class="stage-bottom"><div class="stage-cue"><span class="cue-icon">✳</span><span>UN CORPS.<br><b>PLUSIEURS POSSIBILITÉS.</b></span></div><div class="stage-nav"><button id="prev" aria-label="Couleur précédente">‹</button><span id="stepDots"></span><button id="next" aria-label="Couleur suivante">›</button></div><div class="stage-note">01 <i></i> LE MOUVEMENT AVANT TOUT</div></div>
+   </section>
+   <aside class="details">
+     <div class="detail-top"><span class="product-badge">RUNNING / HOMME</span><button class="icon-btn favorite" id="favorite" aria-label="Ajouter aux favoris"><svg><use href="#heart"/></svg></button></div>
+     <h2 id="productName">Run Motion<br>500</h2><div class="rating"><span>★★★★★</span><b>4,8</b> <span class="muted"> (128 avis)</span></div>
+     <div class="price" id="price">19,99 €</div><p class="desc">Un t-shirt technique pensé pour bouger avec vous. Léger, respirant, prêt à repousser vos limites.</p>
+     <div class="line"></div><div class="label-row"><b>Couleur</b><span id="colorLabel">Bleu électrique</span></div><div class="swatches" id="swatches"></div>
+     <div class="label-row size-label"><b>Taille</b><button id="sizeGuide" class="text-btn">Guide des tailles</button></div><div class="sizes" id="sizes"></div>
+     <div class="stock"><i></i> En stock · Prêt à vous suivre</div>
+     <button class="add" id="add"><svg><use href="#bag"/></svg> Ajouter au panier <span id="addPrice">19,99 €</span></button>
+     <div class="perks"><span><svg><use href="#truck"/></svg> Livraison offerte dès 50 €</span><span><svg><use href="#return"/></svg> Retours sous 30 jours</span></div>
+   </aside>
+ </div>
+ <section class="collection" id="collection"><div class="collection-intro"><div><div class="eyebrow"><span class="pulse"></span> LA COLLECTION MOTION</div><h2>À CHACUN SON RYTHME<span>.</span></h2></div><p>Trois énergies, une même liberté de mouvement.</p></div><div class="collection-grid" id="collectionGrid"></div></section>
+ <section class="concept" id="concept"><div class="concept-logo">✳</div><div><span class="edition">MOTION LAB / NUIT DE L’INFO</span><h2>Le sport n’a pas une seule couleur.</h2><p>Une expérience d’achat immersive qui adapte son atmosphère à votre choix, en temps réel.</p></div><a href="#studio" class="concept-link">Retour au studio ↑</a></section>
+</main>
+<footer><b>DECATHLON <small>motion lab</small></b><span>Concept expérimental non officiel · Nuit de l’Info 2026</span></footer>
+<div class="overlay" id="overlay"></div><aside class="drawer" id="drawer" aria-hidden="true"><div class="drawer-head"><h2 id="drawerTitle">Votre panier</h2><button id="closeDrawer" class="icon-btn" aria-label="Fermer">×</button></div><div id="drawerBody"></div></aside><div class="toast" id="toast" role="status"></div>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none"><symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></symbol><symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.4 5.4 0 0 0-7.6 0L12 5.8l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.8a5.4 5.4 0 0 0 0-7.6Z"/></symbol><symbol id="bag" viewBox="0 0 24 24"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 8V5a4 4 0 0 1 8 0v3"/></symbol><symbol id="truck" viewBox="0 0 24 24"><path d="M2 5h13v12H2zM15 9h4l3 4v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol><symbol id="return" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 3 7M3 4v7h7"/></symbol></svg>
+<script src="app.js"></script>
+</body></html>

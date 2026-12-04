@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr" class="intro-pending" data-universe="maison" data-tone="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Decathlon × Caméléon — chaque sport change de peau</title>
+<meta name="description" content="Caméléon : une fiche produit qui adapte ses couleurs, sa mise en page et ses outils à chaque équipement sportif.">
+<meta name="theme-color" content="#0A1033">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%233643BA%22/%3E%3Cpath d=%22M30 26h22c15 0 24 9 24 24s-9 24-24 24H30z%22 fill=%22none%22 stroke=%22white%22 stroke-width=%2210%22/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo-normal-300-900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="preload" as="image" href="img/official/8766974-0-1200.webp" fetchpriority="high">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/assistant.css">
+<link rel="stylesheet" href="css/lecture.css">
+<link rel="stylesheet" href="css/profil.css">
+</head>
+<body>
+<a class="skip" href="#view">Aller au contenu</a>
+
+<!-- Ouverture -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-inner">
+    <div class="intro-word"><span>D</span><span>E</span><span>C</span><span>A</span><span>T</span><span>H</span><span>L</span><span>O</span><span>N</span></div>
+    <i class="intro-rule"></i>
+    <p class="intro-sub">CAMÉLÉON</p>
+  </div>
+</div>
+
+<!-- Rideau de mue (changement de page / de produit) -->
+<div class="curtain" id="curtain" aria-hidden="true"><div class="curtain-in"><span id="curtainU"></span><b id="curtainP"></b></div></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#accueil" aria-label="Decathlon × Caméléon, accueil">
+    <span class="brand-d">DECATHLON</span><span class="brand-x" aria-hidden="true">×</span><span class="brand-c">Caméléon</span>
+  </a>
+  <nav class="mainnav" aria-label="Navigation principale">
+    <a href="#accueil" data-nav="home">Accueil</a>
+    <a href="#catalogue" data-nav="catalogue">Catalogue</a>
+    <a href="#univers" data-nav="univers">Univers</a>
+  </nav>
+  <div class="tools">
+    <button class="tool" id="searchBtn" aria-label="Rechercher un produit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+    <button class="tool" id="a11yBtn" aria-haspopup="dialog" aria-controls="a11yPanel" aria-label="Confort de lecture et accessibilité"><span aria-hidden="true" class="aa">Aa</span></button>
+    <button class="tool cart-btn" id="cartBtn" aria-haspopup="dialog" aria-controls="cartPanel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1.2 12.2a1 1 0 0 1-1 .8H6.2a1 1 0 0 1-1-.8z"/><path d="M8.5 8V6.5a3.5 3.5 0 0 1 7 0V8"/></svg><span class="sr">Panier, </span><b id="cartCount">0</b><span class="sr"> article(s)</span></button>
+  </div>
+</header>
+
+<main id="view" class="view" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-brand"><b>Decathlon × Caméléon</b><span>Une fiche produit qui change de peau.</span></p>
+    <nav aria-label="Liens de pied de page"><a href="#accueil">Accueil</a><a href="#catalogue">Catalogue</a><a href="#univers">Univers</a><a href="#gravel">Vélo GRVL AF</a><a href="#socks">Chaussettes RS 100</a><a href="/confidentialite.html">Confidentialité</a><button type="button" class="ck-link" data-cookies>Gérer les cookies</button></nav>
+    <p class="foot-note">Prototype réalisé pour le défi Decathlon Digital de la Nuit de l'Info 2026. Fiches GRVL AF et RS 100 : données officielles du défi, prix en euros. Catalogue de 100 références : prix catalogue d'origine, en dollars US.</p>
+  </div>
+</footer>
+
+<!-- Barre d'achat collante -->
+<div class="buybar" id="buybar" role="region" aria-label="Achat rapide"></div>
+
+<!-- Panier -->
+<div class="sheet side" id="cartPanel" role="dialog" aria-modal="true" aria-labelledby="cartTitle" hidden>
+  <div class="sheet-back" data-close></div>
+  <div class="sheet-panel cart-panel">
+    <div class="sheet-head"><h2 id="cartTitle">Panier</h2><button class="close" data-close aria-label="Fermer le panier"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div id="cartBody" class="cart-body"></div>
+  </div>
+</div>
+
+<!-- Accessibilité -->
+<div class="sheet side" id="a11yPanel" role="dialog" aria-modal="true" aria-labelledby="a11yTitle" hidden>
+  <div class="sheet-back" data-close></div>
+  <div class="sheet-panel a11y-panel">
+    <div class="sheet-head"><h2 id="a11yTitle">Confort de lecture</h2><button class="close" data-close aria-label="Fermer les réglages"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <p class="muted">Vos réglages sont mémorisés sur cet appareil.</p>
+    <div class="a11y-list">
+      <label class="toggle"><input type="checkbox" data-a11y="calm"><span class="t-ui" aria-hidden="true"></span><span><b>Lecture épurée</b><small>Une colonne, l'essentiel seulement, aucun décor.</small></span></label>
+      <label class="toggle"><input type="checkbox" data-a11y="legible"><span class="t-ui" aria-hidden="true"></span><span><b>Police très lisible</b><small>Atkinson Hyperlegible, espacements augmentés.</small></span></label>
+      <label class="toggle"><input type="checkbox" data-a11y="contrast"><span class="t-ui" aria-hidden="true"></span><span><b>Contraste renforcé</b><small>Texte noir sur fond blanc, bordures marquées.</small></span></label>
+      <label class="toggle"><input type="checkbox" data-a11y="still"><span class="t-ui" aria-hidden="true"></span><span><b>Réduire les animations</b><small>Supprime les mouvements et les transitions.</small></span></label>
+      <label class="toggle"><input type="checkbox" data-a11y="ruler"><span class="t-ui" aria-hidden="true"></span><span><b>Règle de lecture</b><small>Une bande suit le pointeur pour garder la ligne.</small></span></label>
+    </div>
+    <div class="a11y-size">
+      <b id="sizeLbl">Taille du texte</b>
+      <div class="stepper" role="group" aria-labelledby="sizeLbl">
+        <button data-fs="-1" aria-label="Réduire le texte">A−</button><output id="fsOut" aria-live="polite">100 %</output><button data-fs="1" aria-label="Agrandir le texte">A+</button>
+      </div>
+    </div>
+    <div class="a11y-voice" id="voiceBox">
+      <b>Lecture à voix haute</b>
+      <p class="muted small" id="voiceHint">Disponible sur les fiches produit.</p>
+      <div class="voice-row"><button class="btn btn-ghost btn-sm" id="listenBtn" aria-pressed="false">Écouter la fiche</button>
+      <label class="rate">Vitesse <input type="range" id="rate" min="0.7" max="1.4" step="0.1" value="1"></label></div>
+    </div>
+  </div>
+</div>
+
+<!-- Visionneuse -->
+<div class="sheet" id="lightbox" role="dialog" aria-modal="true" aria-label="Image agrandie" hidden>
+  <div class="sheet-back" data-close></div>
+  <figure class="lb"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption><button class="close" data-close aria-label="Fermer l'image"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></figure>
+</div>
+
+<div class="ruler" id="ruler" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sr" id="announcer" aria-live="polite"></div>
+
+<script src="js/intro.js"></script>
+<script src="data/products.js"></script>
+<script src="data/catalogue-fr.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/profil.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/mue.js"></script>
+<script src="js/lecture.js"></script>
+<script src="js/app.js"></script>
+<script src="js/assistant.js"></script>
+</body>
+</html>

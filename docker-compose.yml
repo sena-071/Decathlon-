@@ -1,0 +1,47 @@
+# Caméléon — déploiement complet : application + Caddy (HTTPS automatique Let's Encrypt).
+# 1. copier .env.example en .env et le remplir (DOMAIN, GROQ_API_KEY) ;
+# 2. pointer le DNS du domaine vers le serveur (ports 80 et 443 ouverts) ;
+# 3. docker compose up -d --build
+services:
+  app:
+    build: .
+    image: cameleon:latest
+    env_file: .env
+    environment:
+      APP_ENV: production
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-https://${DOMAIN}}
+      # l'application n'est joignable que par Caddy, sur le réseau interne
+      FORWARDED_ALLOW_IPS: "*"
+    expose: ["8081"]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    pids_limit: 128
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "5" }
+
+  caddy:
+    image: caddy:2-alpine
+    depends_on:
+      app: { condition: service_healthy }
+    ports: ["80:80", "443:443", "443:443/udp"]
+    environment:
+      DOMAIN: ${DOMAIN}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options: { max-size: "10m", max-file: "5" }
+
+volumes:
+  caddy_data:
+  caddy_config:

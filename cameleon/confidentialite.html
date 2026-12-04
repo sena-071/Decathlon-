@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Confidentialité — Decathlon × Caméléon</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/profil.css">
+<style>
+  .legal { max-width: 760px; margin: 0 auto; padding: 48px var(--pad) 96px; line-height: 1.65; }
+  .legal h1 { font-size: clamp(2rem, 4vw, 3rem); text-transform: uppercase; margin: 24px 0 8px; }
+  .legal h2 { font-size: 1.2rem; text-transform: uppercase; margin: 36px 0 8px; }
+  .legal p, .legal li { color: var(--muted); }
+  .legal b { color: var(--ink); }
+  .legal a { color: var(--accent-ink); }
+  .legal table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  .legal th, .legal td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--line); }
+  .todo { background: color-mix(in srgb, var(--accent) 14%, transparent); padding: 0 4px; border-radius: 4px; color: var(--ink); }
+</style>
+</head>
+<body>
+<main class="legal">
+  <p><a href="/#accueil">← Retour au site</a></p>
+  <h1>Confidentialité</h1>
+  <p>Cette page explique quelles données le site Caméléon utilise, pourquoi, et comment exercer vos droits.</p>
+
+  <h2>Pas de compte</h2>
+  <p>Le site fonctionne sans compte ni connexion. Il n'utilise ni publicité ni mesure d'audience.</p>
+
+  <h2 id="cookies">Cookies : seulement si vous les acceptez</h2>
+  <p>À votre première visite, un bandeau vous demande si vous acceptez les cookies. <b>Refuser est aussi simple qu'accepter</b>, et le site fonctionne de la même façon : vous choisissez alors votre niveau vous-même avec le conseiller.</p>
+  <p>Si vous acceptez, le site estime votre niveau (débutant, intermédiaire ou expert) d'après votre navigation : le niveau technique des fiches que vous lisez (au moins 8 secondes) et le vocabulaire de vos questions au conseiller. Il trie ensuite le catalogue et la section « Lue pour vous » à ce niveau. Un niveau choisi à la main l'emporte toujours sur l'estimation. Ces informations restent dans votre navigateur : elles ne sont ni analysées par le serveur, ni transmises à un tiers.</p>
+  <table>
+    <thead><tr><th>Cookie</th><th>Contenu</th><th>Durée</th></tr></thead>
+    <tbody>
+      <tr><td><b>cameleon_consent</b></td><td>Votre réponse au bandeau (« oui » ou « non »), pour ne pas vous la redemander à chaque page.</td><td>6 mois</td></tr>
+      <tr><td><b>cameleon_profil</b></td><td>Uniquement si vous acceptez : les 30 derniers signaux de niveau (un chiffre de 0 à 2 par fiche lue ou question posée) et si vous avez choisi votre niveau à la main.</td><td>13 mois</td></tr>
+    </tbody>
+  </table>
+  <p><button type="button" class="btn btn-ghost" data-cookies>Modifier mon choix</button> Si vous refusez après avoir accepté, le cookie de profil est supprimé immédiatement.</p>
+
+  <h2>Aucun service tiers au chargement</h2>
+  <p>Les polices de caractères et les images sont servies par le site lui-même : afficher une page n'envoie votre adresse IP à aucun autre service.</p>
+
+  <h2>Ce qui reste dans votre navigateur</h2>
+  <p>Votre panier, vos réglages de lecture, le niveau choisi (débutant, intermédiaire ou expert) et la conversation en cours avec le conseiller sont gardés dans votre navigateur. Ils ne sont pas envoyés au serveur pour y être conservés. Vous pouvez les effacer à tout moment en supprimant les données du site dans votre navigateur.</p>
+
+  <h2>Intelligence artificielle</h2>
+  <p>Pour répondre au conseiller et adapter les fiches, le texte de votre question, le niveau choisi et les informations du produit sont transmis au service Groq, qui fait fonctionner le modèle de langage. Nous n'enregistrons pas le contenu de vos questions.</p>
+
+  <h2>Journaux techniques</h2>
+  <p>Le serveur garde des journaux de fonctionnement (heure, adresse appelée, durée, erreur éventuelle) pour assurer la sécurité et limiter les abus. Votre adresse IP n'y figure jamais en clair.</p>
+
+  <h2>Vos droits</h2>
+  <p>Comme le site ne conserve aucune donnée personnelle sur le serveur, il n'y a pas de compte à consulter ou à supprimer : votre profil de niveau n'existe que dans le cookie de votre navigateur, que vous pouvez effacer avec le bouton « Modifier mon choix » ou les réglages de votre navigateur. Pour toute question, utilisez le contact ci-dessous. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
+
+  <h2>Contact et hébergement</h2>
+  <p>Responsable du traitement : <span class="todo">[nom de l'équipe ou de la structure, à compléter]</span>. Contact : <span class="todo">[adresse e-mail, à compléter]</span>. Hébergement : <span class="todo">[hébergeur et pays, à compléter]</span>.</p>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/profil.js"></script>
+</body>
+</html>

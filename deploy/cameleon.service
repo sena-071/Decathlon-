@@ -1,0 +1,37 @@
+# Caméléon — service systemd (alternative à Docker).
+# Installation : voir README-PRODUCTION.md, section « Sans Docker ».
+[Unit]
+Description=Caméléon (site et conseiller)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=cameleon
+Group=cameleon
+WorkingDirectory=/opt/cameleon
+# GROQ_API_KEY, ALLOWED_ORIGINS… (fichier lisible par root uniquement)
+EnvironmentFile=/etc/cameleon.env
+Environment=APP_ENV=production FORWARDED_ALLOW_IPS=127.0.0.1
+ExecStart=/opt/cameleon/.venv/bin/uvicorn --factory backend.app.main:create_app --host 127.0.0.1 --port 8081 --proxy-headers --no-server-header --no-access-log --timeout-keep-alive 15 --timeout-graceful-shutdown 20
+Restart=on-failure
+RestartSec=3
+
+# durcissement
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+CapabilityBoundingSet=
+SystemCallArchitectures=native
+MemoryMax=256M
+
+[Install]
+WantedBy=multi-user.target

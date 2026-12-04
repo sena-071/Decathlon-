@@ -1,0 +1,19 @@
+# Caméléon — proxy HTTPS. Caddy obtient et renouvelle seul le certificat du domaine.
+{$DOMAIN} {
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		-Server
+	}
+	# le flux du conseiller (SSE) doit passer sans mise en mémoire tampon
+	reverse_proxy app:8081 {
+		flush_interval -1
+		transport http {
+			read_timeout 90s
+		}
+	}
+}
+
+# www → domaine principal
+www.{$DOMAIN} {
+	redir https://{$DOMAIN}{uri} permanent
+}

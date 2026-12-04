@@ -1,0 +1,6604 @@
+{
+ "socks|-|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d’Artengo sont conçues pour le joueur de tennis débutant, offrant confort et protection.",
+   "expert": "Chaussettes hautes en coton avec élasthanne, talon et pointe renforcés, bouclette, intensité faible, poids 0,112 kg."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de nombreux matchs, évitant les trous et les glissements."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton",
+    "effet": "Les zones de frottement sont protégées, réduisant les rougeurs et les ampoules pendant les entraînements."
+   },
+   {
+    "titre": "Maintien du pied",
+    "caracteristique": "élasthanne, tige haute",
+    "effet": "La chaussette épouse le pied et reste en place, même lors de déplacements rapides sur le court."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour plus de résistance et de confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique qui apporte élasticité et maintien."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts supplémentaires au talon pour éviter l'usure."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts à l'avant du pied pour protéger les orteils."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Prix variable selon le coloris."
+     },
+     {
+      "element": "Garantie",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture pendant un an contre les défauts."
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux au contact de la peau."
+     },
+     {
+      "element": "Composition",
+      "valeur": "79 % coton, 1 % élasthanne, 2 % polyamide, 18 % polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Mélange équilibré pour douceur et élasticité."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Ne gêne pas le ressenti du pied."
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Hauteur",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la cheville pour plus de maintien."
+     },
+     {
+      "element": "Taille",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées à la plupart des pieds adultes."
+     },
+     {
+      "element": "Poids",
+      "valeur": "0,112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légères, n'alourdissent pas le pied."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "Programme délicat, température maximale 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Facile à entretenir sans abîmer le tissu."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "Sèche‑linge à tambour rotatif, 60 °C max",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Séchage possible sans rétrécissement."
+     },
+     {
+      "element": "Nettoyage à sec",
+      "valeur": "non autorisé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Doit être lavé en machine."
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique pour plusieurs utilisations."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de couleur selon préférence."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Indice de résistance aux UV"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|badminton|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d’Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection.",
+   "expert": "Chaussettes tige haute en coton avec élasthanne, renforts talon et pointe, épaisseur fine, intensité faible."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Renfort talon et pointe",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Protège contre l’usure lors des déplacements rapides sur le court de badminton, prolongeant la durée de vie des chaussettes."
+   },
+   {
+    "titre": "Réduction des irritations",
+    "caracteristique": "renforts bouclettes sur les zones de frottement",
+    "effet": "Évite les ampoules pendant les matchs intenses, assurant confort toute la partie."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "Assure un maintien optimal du pied, évitant le glissement dans la chaussure pendant les déplacements rapides."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "renforts",
+    "explication": "Renforts de tissu aux zones sollicitées pour plus de solidité."
+   },
+   {
+    "terme": "bouclette",
+    "explication": "Tissu plus épais à certains points pour résistance et confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques offrant élasticité et maintien du pied."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux"
+     },
+     {
+      "element": "Composition",
+      "valeur": "79% Coton, 1% Élasthanne, 2% Polyamide, 18% Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mi-mollet"
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "tailles disponibles",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "Température maximale 40°C",
+      "compatibilite": "",
+      "implication": "Préserve les fibres"
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche-linge possible",
+      "condition": "Température maximale 60°C",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Interdiction",
+      "valeur": "nettoyage à sec",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Prix",
+      "valeur": "3, 3,79, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Garantie",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, résistance UV, abrasion, vieillissement accéléré, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Indice de respirabilité",
+   "Indice de compression",
+   "Certification Oeko‑Tex"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|frescobol|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes Artengo sont conçues pour le joueur de tennis débutant, offrant confort et protection.",
+   "expert": "Chaussettes hautes en coton avec élasthanne, renforts talon et pointe, bouclette ciblée, indice de résistance à l'abrasion validé en laboratoire."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale du sèche‑linge 60°C, basse température.",
+    "usage": false
+   },
+   {
+    "texte": "Ne pas repasser, blanchiment exclu.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de longues parties de frescobol, évitant les trous."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton doux",
+    "effet": "Les zones de frottement sont protégées, réduisant les ampoules lors des déplacements rapides sur le sable."
+   },
+   {
+    "titre": "Maintien et élasticité",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "La chaussette épouse le pied, offrant stabilité et confort pendant les coups puissés."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais renforçant résistance et confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique assurant élasticité et maintien du pied."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts supplémentaires au talon pour éviter l'usure."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts à l'avant du pied pour protéger les orteils."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté pour ne pas alourdir le pied."
+     },
+     {
+      "element": "Prix",
+      "valeur": "3, 3,79, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort naturel."
+     },
+     {
+      "element": "Composition",
+      "valeur": "79% Coton, 1% Élasthanne, 2% Polyamide, 18% Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Allie douceur et élasticité."
+     },
+     {
+      "element": "Élasticité",
+      "valeur": "élasthanne",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure maintien du pied."
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Hauteur",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la cheville pour protection."
+     },
+     {
+      "element": "Tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées à la plupart des pieds adultes."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, température maximale 40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les renforts et la bouclette."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif, max 60°C, basse température",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Ne pas repasser, blanchiment exclu",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Compatibilité",
+    "lignes": [
+     {
+      "element": "Sports",
+      "valeur": "badminton, frescobol, padel, racquetball, speedball, squash, pickleball, tennis, frontenis, chistera, pasaka, pelote à main nue, rebot, xare, pala gomme pleine, jokari",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Usage recherché",
+      "valeur": "Frescobol",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Conçues pour les mouvements rapides sur sable."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie",
+    "lignes": [
+     {
+      "element": "Durée",
+      "valeur": "1 an(s)",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|padel|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection au pied.",
+   "expert": "Chaussettes à tige haute en coton avec élasthanne, renforts talon et pointe, bouclette ciblée, poids 0,112 kg, intensité faible."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Séchage en sèche‑linge à température maximale de 60 °C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de longues parties de padel, évitant les trous prématurés."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton",
+    "effet": "Les zones de frottement sont protégées, réduisant les ampoules lors des déplacements rapides sur le court."
+   },
+   {
+    "titre": "Maintien du pied",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "La chaussette épouse le pied, offrant stabilité et évitant le glissement dans la chaussure pendant le jeu."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour renforcer la résistance et le confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique qui apporte élasticité et maintien du pied."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Niveau de pratique",
+      "valeur": "débutant, tous niveaux",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Convient aux joueurs novices comme aux plus expérimentés."
+     },
+     {
+      "element": "Intensité",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptée aux séances d'entraînement légères."
+     },
+     {
+      "element": "Type de tige",
+      "valeur": "haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet pour plus de protection."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté et bonne respirabilité."
+     },
+     {
+      "element": "Hauteur",
+      "valeur": "mi‑mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protection du bas du mollet."
+     }
+    ]
+   },
+   {
+    "groupe": "Composition",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort naturel et absorption de l'humidité."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 % (dans composition)",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure l'élasticité."
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforce la durabilité."
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Contribue à la résistance à l'usure."
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles et coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pieds adultes."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de style selon préférence."
+     }
+    ]
+   },
+   {
+    "groupe": "Prix",
+    "lignes": [
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "selon coloris",
+      "compatibilite": "",
+      "implication": "Tarif abordable pour un lot de 3 paires."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie",
+    "lignes": [
+     {
+      "element": "Durée",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre défauts de fabrication."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et la forme."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge possible, max 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Séchage rapide sans endommager."
+     },
+     {
+      "element": "Nettoyage à sec",
+      "valeur": "interdit",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Éviter pour ne pas altérer le tissu."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de durabilité en lavages"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|racquetball|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection grâce à du coton et des renforts.",
+   "expert": "Chaussettes à tige haute en coton (79 %)/élasthanne, avec zones renforcées talon et pointe, bouclette anti‑frottement, poids 0,112 kg, testées laboratoire et terrain."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Séchage en sèche‑linge à température maximale de 60 °C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Renforts anti‑frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Les zones renforcées protègent le talon et les pointes lors des déplacements rapides en racquetball, réduisant les douleurs."
+   },
+   {
+    "titre": "Réduction des irritations",
+    "caracteristique": "bouclette, coton",
+    "effet": "La bouclette épaisse sous le talon et les orteils limite les frottements, évitant les ampoules pendant les matchs intenses."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "L’élasthanne assure un bon maintien du pied, évitant le glissement de la chaussette pendant les changements de direction."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Tissu plus épais placé aux points de frottement pour plus de résistance."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique apportant élasticité et maintien du pied."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts de matière au talon pour résister à l’usure."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts à l’avant du pied pour protéger les orteils."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Niveau de pratique",
+      "valeur": "débutant, tous niveaux",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Convient aux joueurs novices comme aux plus expérimentés."
+     },
+     {
+      "element": "Intensité",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées à des séances d’entraînement modérées."
+     },
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet, offrant un bon maintien."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légères, n’alourdissent pas le pied."
+     },
+     {
+      "element": "Hauteur",
+      "valeur": "mi‑mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la cheville sans gêner le mouvement."
+     }
+    ]
+   },
+   {
+    "groupe": "Composition",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure douceur et respirabilité."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte élasticité et maintien."
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforce la résistance à l’abrasion."
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Contribue à la durabilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles et coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pieds adultes."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de couleurs classiques."
+     }
+    ]
+   },
+   {
+    "groupe": "Prix",
+    "lignes": [
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "lot de 3 paires",
+      "compatibilite": "",
+      "implication": "Tarif économique pour un lot complet."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, température max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Facile à entretenir sans abîmer le tissu."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge possible, max 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Séchage rapide sans risque de rétrécissement."
+     },
+     {
+      "element": "Interdiction",
+      "valeur": "ne pas nettoyer à sec, pas de blanchiment, ne pas repasser",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite les traitements qui détérioreraient les fibres."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie et tests",
+    "lignes": [
+     {
+      "element": "Garantie",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre les défauts de fabrication."
+     },
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure conformité aux exigences de durabilité."
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Produit performant lors d’une utilisation sportive."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité",
+   "épaisseur en millimètres"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|speedball|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes Artengo sont destinées aux joueurs de tennis débutants, offrant confort et protection adaptée.",
+   "expert": "Chaussettes tige haute en coton (79 %)/élasthanne (1 %) avec renforts talon et pointe, épaisseur fine, intensité faible."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Séchage en sèche‑linge à tambour rotatif possible, température maximale de l’air évacué 60 °C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Les zones renforcées protègent le pied lors des déplacements rapides en speedball, évitant l’usure prématurée."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "bouclette, coton",
+    "effet": "La bouclette épaisse sous le talon et les orteils réduit les frottements, limitant les irritations pendant les matchs intenses."
+   },
+   {
+    "titre": "Maintien du produit",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "L’élasthanne assure un bon ajustement du pied, évitant le glissement de la chaussette pendant le jeu."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Tissu plus épais placé aux points de frottement pour plus de résistance."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques assurant élasticité et maintien du pied."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts supplémentaires au talon pour éviter l’usure."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts à l’avant du pied pour protéger les orteils."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet, protège davantage le pied."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confortable sans alourdir le pied."
+     },
+     {
+      "element": "Intensité",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptée aux entraînements légers et aux débutants."
+     },
+     {
+      "element": "Hauteur",
+      "valeur": "mi‑mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la cheville lors des mouvements rapides."
+     }
+    ]
+   },
+   {
+    "groupe": "Composition",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte douceur et respirabilité."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure élasticité et maintien."
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforce la résistance à l’abrasion."
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Contribue à la durabilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles & Coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des tailles adultes."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de couleurs classiques."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et les renforts."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour, max 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Sécher rapidement sans abîmer le tissu."
+     },
+     {
+      "element": "Nettoyage à sec",
+      "valeur": "interdit",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Utiliser uniquement lavage en machine."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie",
+    "lignes": [
+     {
+      "element": "Durée",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre défauts de fabrication."
+     }
+    ]
+   },
+   {
+    "groupe": "Prix",
+    "lignes": [
+     {
+      "element": "Lot de 3 paires",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Tarif selon coloris, achat économique en lot."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|squash|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d'Artengo sont conçues pour le joueur de tennis débutant, offrant confort et protection.",
+   "expert": "Chaussettes à tige haute en coton (79 %) avec élasthanne (1 %) et renforts talon/pointes, poids 0,112 kg, élasticité adaptée aux mouvements."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et les pointes restent intacts même après de longs échanges de squash, évitant les trous prématurés."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton",
+    "effet": "Les zones de frottement sont protégées, réduisant les ampoules lors de déplacements rapides sur le court."
+   },
+   {
+    "titre": "Maintien du produit",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "La chaussette épouse le pied, assurant un maintien stable pendant les changements de direction en squash."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour renforcer la résistance et le confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique apportant élasticité et maintien du pied."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts supplémentaires au talon pour éviter l'usure."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts à l'avant du pied pour protéger les orteils."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Usage recherché",
+      "valeur": "Squash",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux au contact de la peau"
+     },
+     {
+      "element": "Composition",
+      "valeur": "79 % Coton, 1 % Élasthanne, 2 % Polyamide, 18 % Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Allie douceur, élasticité et résistance"
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Taille",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "tailles de pied",
+      "implication": "Couvre la plupart des pieds adultes"
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la cheville"
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Ne gêne pas le ressenti du sol"
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme de lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Température maximale lavage",
+      "valeur": "40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif, 60°C max",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique"
+     },
+     {
+      "element": "Poids communiqué",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Léger à transporter"
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Produit validé pour durabilité"
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Performance confirmée en usage sport"
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de compression"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|pickleball|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection au pied.",
+   "expert": "Chaussettes tige haute en coton avec élasthanne, renforts talon et pointe, indice d'intensité faible, adaptées à la pratique du pickleball."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de séchage en sèche‑linge 60°C.",
+    "usage": false
+   },
+   {
+    "texte": "Intensité faible, pas recommandé pour efforts intenses.",
+    "usage": true
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons et pointes",
+    "effet": "Les zones renforcées évitent l'usure lors des déplacements rapides sur le terrain de pickleball."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "bouclette et coton",
+    "effet": "La bouclette épaisse et le coton réduisent les frottements, prévenant les ampoules pendant les matchs."
+   },
+   {
+    "titre": "Bon maintien",
+    "caracteristique": "élasthanne et forme épousant le pied",
+    "effet": "L'élasthanne assure une bonne élasticité, maintenant la chaussette en place pendant les changements de direction."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour renforcer et protéger le pied."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique offrant élasticité et maintien."
+   },
+   {
+    "terme": "tige haute",
+    "explication": "Chaussure qui couvre le mollet jusqu'au mi‑mollet."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques générales",
+    "lignes": [
+     {
+      "element": "Niveau de pratique",
+      "valeur": "débutant, tous niveaux",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Intensité",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Convient aux activités à effort modéré"
+     },
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Style",
+      "valeur": "uni",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Composition",
+      "valeur": "79% coton, 1% élasthanne, 2% polyamide, 18% polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Léger, n'alourdit pas le pied"
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Première utilisation",
+      "valeur": "laver avant",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Température lavage maximale",
+      "valeur": "40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Température séchage maximale",
+      "valeur": "60°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Ne pas repasser",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Blanchiment exclu",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Garantie",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Sports compatibles",
+    "lignes": [
+     {
+      "element": "Sports",
+      "valeur": "badminton, frescobol, padel, racquetball, speedball, squash, pickleball, tennis, frontenis, chistera, pasaka, pelote à main nue, rebot, xare, pala gomme pleine, jokari",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|tennis|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection.",
+   "expert": "Chaussettes tennis hautes en coton avec élasthanne, talon et pointe renforcés, bouclette ciblée, intensité faible, poids 0,112 kg."
+  },
+  "limites": [
+   {
+    "texte": "Entretien : Ne pas nettoyer à sec.",
+    "usage": true
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "talon et pointe renforcés",
+    "effet": "Le talon et la pointe restent intacts même après de nombreux déplacements sur le court, évitant les trous prématurés."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes sur zones de frottement",
+    "effet": "Les bouclette réduisent les frottements, limitant les ampoules lors de longues séances de tennis."
+   },
+   {
+    "titre": "Maintien du produit",
+    "caracteristique": "bonne élasticité donnée par l'élasthanne",
+    "effet": "La chaussette épouse le pied, assurant un maintien stable pendant les déplacements rapides."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour renforcer et protéger."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques assurant élasticité et maintien."
+   },
+   {
+    "terme": "intensité faible",
+    "explication": "Conçu pour des activités à faible contrainte physique."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Usage recherché",
+      "valeur": "Tennis",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux au pied"
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte élasticité"
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Tige",
+      "valeur": "haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre jusqu'au mi-mollet"
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées aux pieds adultes"
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Température maximale lavage",
+      "valeur": "40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Séchage en sèche‑linge",
+      "valeur": "possible à 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Interdit"
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique"
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|frontenis|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d'Artengo sont conçues pour le joueur de tennis débutant, offrant confort et protection.",
+   "expert": "Chaussettes tige haute en coton (79 %) avec élasthanne (1 %), talon et pointe renforcés, poids 0,112 kg, élasticité adaptée aux mouvements."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de séchage de 60°C.",
+    "usage": false
+   },
+   {
+    "texte": "Laver avant la première utilisation.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de longues parties de frontenis, évitant les trous."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton doux",
+    "effet": "Les zones de frottement sont protégées, réduisant les rougeurs pendant les déplacements rapides sur le court."
+   },
+   {
+    "titre": "Bon maintien du pied",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "La chaussette épouse le pied, assurant stabilité et confort pendant les changements de direction."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "renforts",
+    "explication": "Renforts de tissu aux zones sollicitées pour plus de solidité."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques offrant élasticité et maintien du pied."
+   },
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour renforcer le talon, les orteils et la plante."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Usage recherché",
+      "valeur": "Frontenis",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Niveau de pratique",
+      "valeur": "débutant, tous niveaux",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux au contact de la peau."
+     },
+     {
+      "element": "Composition",
+      "valeur": "79 % Coton, 1 % Élasthanne, 2 % Polyamide, 18 % Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Sensation légère, peu d'encombrement."
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le tibia, protège contre les chocs."
+     },
+     {
+      "element": "Taille disponible",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées à la plupart des pieds adultes."
+     },
+     {
+      "element": "Poids communiqué",
+      "valeur": "0,112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté facilitant la mobilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Température maximale lavage",
+      "valeur": "40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et les renforcements."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif possible, 60°C max",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Séchage rapide sans détérioration."
+     },
+     {
+      "element": "Interdiction",
+      "valeur": "nettoyage à sec, repassage, blanchiment",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique pour plusieurs utilisations."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de style selon préférence."
+     },
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, résistance UV, abrasion, vieillissement accéléré, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Garantie de durabilité et sécurité."
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Performance confirmée sur le court."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de compression",
+   "norme de résistance à l'abrasion"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|chistera|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d’Artengo sont conçues pour le joueur de tennis débutant, offrant confort et protection.",
+   "expert": "Chaussettes à tige haute en coton avec 1% d’élasthanne, renforts talon et pointe, épaisseur fine, intensité faible, testées en laboratoire et sur le terrain."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Les zones renforcées évitent l’usure lors des déplacements rapides sur le terrain de chistera."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton",
+    "effet": "Les bouclettes réduisent les frottements, limitant les irritations pendant les matchs prolongés."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "L’élasthanne assure un bon maintien du pied, évitant le glissement dans la chaussure."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "renforts",
+    "explication": "Renforts de tissu aux zones de frottement pour plus de durabilité."
+   },
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais qui augmente résistance et confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques offrant élasticité et maintien du pied."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Usage recherché",
+      "valeur": "Chistera",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux"
+     },
+     {
+      "element": "Composition",
+      "valeur": "79% Coton, 1% Élasthanne, 2% Polyamide, 18% Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1%",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte élasticité"
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté"
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Température maximale lavage",
+      "valeur": "40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche-linge à tambour rotatif possible, 60°C max",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "interdit",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite détérioration"
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement accéléré, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "tailles disponibles",
+      "implication": ""
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Indice de respirabilité",
+   "Norme EN applicable"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|pasaka|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d'Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection.",
+   "expert": "Chaussettes à tige haute en coton avec élasthanne, renforts talon et pointe, épaisseur fine, intensité faible."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Les zones renforcées protègent le pied lors des déplacements rapides sur le court, évitant les trous prématurés."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "bouclettes, coton",
+    "effet": "Les bouclettes réduisent les frottements, limitant les ampoules pendant les échanges prolongés."
+   },
+   {
+    "titre": "Maintien du produit",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "L'élasthanne assure un ajustement serré qui suit le pied, évitant le glissement de la chaussette."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts de tissu au talon pour plus de solidité."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts au niveau des orteils pour résister à l'usure."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques offrant élasticité et maintien."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Conçues pour le tennis et d'autres sports de raquette."
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Prix",
+      "valeur": "3, 3,79, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Tarif variable selon la couleur."
+     },
+     {
+      "element": "Garantie",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre défauts de fabrication."
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte douceur et respirabilité."
+     },
+     {
+      "element": "Composition",
+      "valeur": "79 % Coton, 1 % Élasthanne, 2 % Polyamide, 18 % Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Mélange assurant confort et élasticité."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Idéale pour les chaussures de sport."
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Tige",
+      "valeur": "haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre jusqu'au mi-mollet."
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la cheville."
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légères à porter."
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées à la plupart des pieds adultes."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les renforts."
+     },
+     {
+      "element": "Température lavage maximale",
+      "valeur": "40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite le rétrécissement."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif possible, 60°C max",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Sécher rapidement sans abîmer le tissu."
+     },
+     {
+      "element": "Interdiction",
+      "valeur": "nettoyage à sec, blanchiment, repassage",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Ces procédés endommagent les fibres."
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique pour l'utilisateur."
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, résistance UV, abrasion, vieillissement accéléré, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Garantie de durabilité et sécurité."
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Performance confirmée sur le court."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de compression",
+   "épaisseur en millimètres"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|pelote-a-main-nue|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 sont conçues pour les joueurs de tennis débutants, offrant confort et protection grâce à leur coton et élasthanne.",
+   "expert": "Chaussettes Artengo tige haute, coton 79 % avec élasthanne, zones renforcées talon et pointe, bouclette anti‑abrasion, poids 0,112 kg, testées laboratoire et terrain."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40 °C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Lors d'un match de pelote à main nue, les zones renforcées évitent l'usure rapide du talon et des pointes, prolongeant la durée de vie des chaussettes."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton",
+    "effet": "Les bouclette et le coton réduisent les frottements, limitant les irritations même après de longues séances de jeu."
+   },
+   {
+    "titre": "Bon maintien",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "L'élasthanne assure une bonne tenue du pied, évitant le glissement dans la chaussure pendant les déplacements rapides."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Tissu plus épais renforçant la résistance aux frottements."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques assurant élasticité et maintien du pied."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet, protège davantage le pied."
+     },
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte douceur et respirabilité."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort léger, idéal pour sports rapides."
+     },
+     {
+      "element": "Poids",
+      "valeur": "0,112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté facilitant les déplacements."
+     }
+    ]
+   },
+   {
+    "groupe": "Composition",
+    "lignes": [
+     {
+      "element": "Coton",
+      "valeur": "79 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure douceur et absorption de la transpiration."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Garantit élasticité et maintien."
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforce la résistance à l'usure."
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Contribue à la durabilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles et coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pointures adultes."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de styles pour tous les goûts."
+     }
+    ]
+   },
+   {
+    "groupe": "Prix",
+    "lignes": [
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "lot de 3 paires",
+      "compatibilite": "",
+      "implication": "Tarif économique pour un lot complet."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie",
+    "lignes": [
+     {
+      "element": "Durée",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre défauts de fabrication."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et la forme."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif, max 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Sécher rapidement sans abîmer le tissu."
+     },
+     {
+      "element": "Nettoyage à sec",
+      "valeur": "non recommandé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite détérioration du coton."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Indice de respirabilité",
+   "Épaisseur en millimètres",
+   "Certification environnementale"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|rebot|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 sont conçues pour le joueur de tennis débutant, offrant confort et protection grâce à leur coton et élasthanne.",
+   "expert": "Chaussettes Artengo à tige haute, coton 79 % avec renforts talon et pointe, épaisseur fine, poids 0.112 kg, testées en laboratoire pour abrasion et UV."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Les zones renforcées protègent vos pieds des frottements lors des déplacements rapides sur le court de rebot."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "bouclette, coton",
+    "effet": "La bouclette épaisse sous le talon et les orteils réduit les irritations pendant les échanges intenses."
+   },
+   {
+    "titre": "Maintien du produit",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "L’élasthanne assure une bonne tenue du pied, évitant le glissement de la chaussette pendant le jeu."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "frottement",
+    "explication": "Contact répété qui peut user le tissu."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques très extensibles."
+   },
+   {
+    "terme": "bouclette",
+    "explication": "Tissu plus épais renforçant certaines zones."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Niveau de pratique",
+      "valeur": "débutant, tous niveaux",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Convient aux joueurs novices comme aux plus expérimentés."
+     },
+     {
+      "element": "Intensité",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées aux séances d’entraînement légères."
+     },
+     {
+      "element": "Type de tige",
+      "valeur": "haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet pour plus de protection."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Ne gêne pas le mouvement du pied."
+     },
+     {
+      "element": "Hauteur",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la cheville."
+     }
+    ]
+   },
+   {
+    "groupe": "Composition",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure douceur et respirabilité."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte élasticité."
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforce la résistance."
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Améliore la durabilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles et coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pieds adultes."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de style varié."
+     }
+    ]
+   },
+   {
+    "groupe": "Prix",
+    "lignes": [
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "lot de 3 paires",
+      "compatibilite": "",
+      "implication": "Tarif économique pour un lot."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie",
+    "lignes": [
+     {
+      "element": "Durée",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre les défauts de fabrication."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et la forme."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif, max 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Sécher rapidement sans abîmer."
+     },
+     {
+      "element": "Interdiction",
+      "valeur": "nettoyage à sec, repassage, blanchiment",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite détérioration du tissu."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de compression"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|xare|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 d'Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection.",
+   "expert": "Chaussettes à tige haute en coton avec élasthanne, renforts talon et pointe, épaisseur fine, intensité faible."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Renfort talon et pointe",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Protège le pied contre les frottements lors des déplacements rapides sur le terrain de Xare."
+   },
+   {
+    "titre": "Réduction irritations",
+    "caracteristique": "renforts bouclettes sur zones de frottement",
+    "effet": "Diminue les rougeurs quand on glisse sur le sol dur du Xare."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "Assure un maintien stable du pied pendant les changements de direction en Xare."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques très extensibles qui offrent élasticité et maintien."
+   },
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais renforçant résistance et confort."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Généralités",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Usage recherché",
+      "valeur": "Xare",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux au contact de la peau."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1.0 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Apporte élasticité et maintien."
+     },
+     {
+      "element": "Composition totale",
+      "valeur": "79 % Coton, 1 % Élasthanne, 2 % Polyamide, 18 % Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Tige",
+      "valeur": "haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet, protège davantage."
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Reste discrète sous la chaussure."
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées à la plupart des pieds adultes."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Température maximale lavage",
+      "valeur": "40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif possible, 60 °C max",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Interdiction",
+      "valeur": "nettoyage à sec, repassage, blanchiment",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Quantité",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique."
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, résistance UV, abrasion, vieillissement accéléré, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|pala-gomme-pleine|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes Artengo sont conçues pour le joueur de tennis débutant, offrant confort et protection au pied.",
+   "expert": "Chaussettes en coton avec 1 % élasthanne, tige haute mi‑mollet, zones renforcées talon et pointe, poids 0,112 kg, testées laboratoire et terrain."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Séchage en sèche‑linge à tambour rotatif possible, température maximale 60 °C.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage 40 °C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de longues parties de tennis, évitant les trous prématurés."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton doux",
+    "effet": "Les zones de frottement sont protégées, réduisant les ampoules lors des déplacements rapides sur le court."
+   },
+   {
+    "titre": "Bon maintien",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "La chaussette épouse le pied, offrant stabilité lors des changements de direction et des services puissants."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais renforçant résistance et confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique assurant élasticité et maintien du pied."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforcement spécifique au talon pour éviter l'usure."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Niveau de pratique",
+      "valeur": "débutant, tous niveaux",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Convient aux joueurs novices comme aux plus expérimentés."
+     },
+     {
+      "element": "Intensité",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées à des séances d'entraînement modérées."
+     },
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mollet, protège davantage."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Ne gêne pas le ressenti du pied."
+     },
+     {
+      "element": "Hauteur",
+      "valeur": "mi‑mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la cheville sans être encombrante."
+     }
+    ]
+   },
+   {
+    "groupe": "Composition",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure douceur et respirabilité."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Fournit élasticité pour un bon maintien."
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforce la durabilité du tissu."
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Contribue à la résistance à l'usure."
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles et coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pointures adultes."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de couleurs classiques."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et les renforcements."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour rotatif possible, max 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Sécher rapidement sans abîmer le tissu."
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite les produits chimiques agressifs."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie",
+    "lignes": [
+     {
+      "element": "Durée",
+      "valeur": "1 an(s)",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre défauts de fabrication."
+     }
+    ]
+   },
+   {
+    "groupe": "Prix",
+    "lignes": [
+     {
+      "element": "Lot de 3 paires",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Tarif selon coloris, achat économique en lot."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de compression",
+   "norme EN spécifique aux chaussettes sportives"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|jokari|39211d60bc84|-|de1bde98": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 sont conçues pour les joueurs de tennis débutants qui recherchent confort et protection.",
+   "expert": "Chaussettes Artengo à tige haute, coton principal avec élasthanne, zones renforcées talon et pointe, bouclette anti‑irritation, testées laboratoire et terrain."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Résistance au frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Les zones renforcées protègent le talon et la pointe lors des déplacements rapides sur le terrain de jokari, évitant l'usure prématurée."
+   },
+   {
+    "titre": "Limitation des irritations",
+    "caracteristique": "renforts bouclettes, coton",
+    "effet": "Les bouclettes et le coton doux réduisent les frottements, limitant les irritations même après de longues parties de jokari."
+   },
+   {
+    "titre": "Maintien et élasticité",
+    "caracteristique": "élasthanne, bonne élasticité",
+    "effet": "L'élasthanne assure un bon ajustement du pied, évitant le glissement de la chaussette pendant le jeu."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour plus de résistance et confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques offrant élasticité et maintien du pied."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts spécifiques au talon pour éviter l'usure."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts à l'avant du pied pour protéger la pointe."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Nature",
+      "valeur": "chaussettes",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Livraison de trois paires prêtes à l'emploi."
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux au contact de la peau."
+     },
+     {
+      "element": "Composition",
+      "valeur": "79 % coton, 1 % élasthanne, 2 % polyamide, 18 % polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Mélange assurant douceur, élasticité et durabilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Tige",
+      "valeur": "haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre jusqu'au mi‑mollet."
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi‑mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la cheville lors du jeu."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Sensations légères, peu de volume ajouté."
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté pour ne pas alourdir le pied."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les renforts et la bouclette."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à tambour, max 60 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Séchage possible sans détérioration."
+     },
+     {
+      "element": "Interdiction",
+      "valeur": "ne pas nettoyer à sec, pas de repassage, blanchiment exclu",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite dommages aux fibres."
+     }
+    ]
+   },
+   {
+    "groupe": "Compatibilité",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Adaptées aux pieds adultes standards."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de couleur selon préférence."
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Garantie de résistance et sécurité."
+     },
+     {
+      "element": "Tests terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Performance confirmée lors du jeu."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de compression",
+   "épaisseur en mm"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [],
+    "expert": []
+   },
+   "forts": [],
+   "limites": [],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "gravel|-|3146b8f29016|43a98c24d1|e8697dfe": {
+  "essentiel": {
+   "debutant": "Vélo gravel en aluminium et carbone, idéal pour les sorties régulières et les premières aventures en bikepacking.",
+   "expert": "Gravel 1x12 à transmission SRAM Apex, cadre aluminium 6061 double épaisseur, fourche carbone, freins hydrauliques 160 mm, poids 10,5 kg."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas dépasser le poids maximal cycliste + équipement de 110 kg",
+    "usage": false
+   },
+   {
+    "texte": "Ne pas laver à jet haute pression, éviter le séchage en tambour",
+    "usage": false
+   },
+   {
+    "texte": "Kit tubeless non fourni, montage tubeless à réaliser soi‑même",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Transmission fluide 12 vitesses",
+    "caracteristique": "Transmission SRAM Apex 12 vitesses - Mono plateau 40T - Cassette 11/44",
+    "effet": "Permet de changer rapidement de vitesse sur terrain varié, sans souci de chaîne qui saute, même en montée raide."
+   },
+   {
+    "titre": "Freinage puissant et précis",
+    "caracteristique": "Freins à disque hydrauliques SRAM Apex D1 - 160 mm avant et arrière",
+    "effet": "Assure un arrêt fiable sur chemins boueux ou descentes abruptes, avec un seul doigt."
+   },
+   {
+    "titre": "Confort sur longues distances",
+    "caracteristique": "Fourche carbone, cadre aluminium, géométrie adaptée, pneus 45‑50 mm tubeless ready",
+    "effet": "Absorbe les vibrations et réduit la fatigue lors de longues randonnées ou bikepacking."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "Transmission SRAM Apex",
+    "explication": "Groupe de vitesses 12 rapports avec plateau unique, fiable et léger."
+   },
+   {
+    "terme": "Freins à disque hydrauliques",
+    "explication": "Système de freinage utilisant du liquide pour une puissance constante."
+   },
+   {
+    "terme": "Tubeless ready",
+    "explication": "Jantes compatibles tubeless, mais le kit doit être installé séparément."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques principales",
+    "lignes": [
+     {
+      "element": "Cadre",
+      "valeur": "Aluminium 6061 double épaisseur",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Structure solide et légère, adaptée au gravel"
+     },
+     {
+      "element": "Fourche",
+      "valeur": "Carbone",
+      "condition": "",
+      "compatibilite": "compatible garde‑boue et porte‑bagage",
+      "implication": "Rigidité accrue, meilleure absorption des chocs"
+     },
+     {
+      "element": "Poids",
+      "valeur": "10,5 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Vélo maniable, mais légèrement plus lourd à porter"
+     },
+     {
+      "element": "Taille des roues",
+      "valeur": "700 mm",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Compatible pneus 35‑50 mm"
+     }
+    ]
+   },
+   {
+    "groupe": "Transmission",
+    "lignes": [
+     {
+      "element": "Plateau",
+      "valeur": "40 T",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Rapport large pour vitesse sur plat"
+     },
+     {
+      "element": "Cassette",
+      "valeur": "11‑44 T",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture suffisante des pentes modérées"
+     },
+     {
+      "element": "Manettes",
+      "valeur": "Shifter SRAM Apex 1x12",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Changement de vitesse simple et précis"
+     }
+    ]
+   },
+   {
+    "groupe": "Freinage",
+    "lignes": [
+     {
+      "element": "Disques",
+      "valeur": "160 mm centrelock",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Freinage puissant à l'avant et à l'arrière"
+     },
+     {
+      "element": "Leviers",
+      "valeur": "SRAM Apex D1",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Modulation fine du freinage"
+     }
+    ]
+   },
+   {
+    "groupe": "Roues et pneus",
+    "lignes": [
+     {
+      "element": "Jantes",
+      "valeur": "Aluminium 6069, 28 rayons",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Robustes, adaptées au off‑road"
+     },
+     {
+      "element": "Pneus",
+      "valeur": "Hutchinson Touareg 45 x 700 mm",
+      "condition": "",
+      "compatibilite": "compatible tubeless ready",
+      "implication": "Bon compromis route / gravier"
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "Éviter jet haute pression",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les joints et la finition"
+     },
+     {
+      "element": "Lubrification",
+      "valeur": "Lubrifier transmission après lavage",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure durabilité du groupe"
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Couleur exacte du cadre (beige crème indiqué mais pas de code couleur)"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "G09",
+      "texte": "Vélotaf 15 km par jour plus les sorties du week-end. Garde-boue et porte-bagage montés sans difficulté grâce aux fixations prévues. Les pneus de 45 sont un peu lents sur route lisse, je pense passer plus fin pour la route.",
+      "note": 4.0,
+      "date": "2026-10-27",
+      "auteur": "Claire M.",
+      "fictif": true,
+      "pourquoi": "Fixations faciles, pneus un peu lents sur route.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G01",
+      "texte": "Mon premier vélo à cintre route, je venais du VTC. Les trois premières sorties, la position surprend, puis on s'y fait. Les freins à disque hydrauliques rassurent beaucoup dans les descentes de chemin : on freine fort avec un seul doigt.",
+      "note": 5.0,
+      "date": "2026-10-12",
+      "auteur": "Inès B.",
+      "fictif": true,
+      "pourquoi": "Adaptation de la position, freins rassurants.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G06",
+      "texte": "1,78 m, pris en M sur les conseils du vendeur : bonne position dès le départ. Il est plus lourd que je l'imaginais quand on le porte dans l'escalier, mais une fois dessus on ne le sent pas.",
+      "note": 4.0,
+      "date": "2026-10-03",
+      "auteur": "Sami K.",
+      "fictif": true,
+      "pourquoi": "Bonne position dès le départ, poids un peu élevé à porter.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G13",
+      "texte": "Pour une débutante, je trouve la position assez allongée : j'ai fait remonter la potence en magasin. Je ne savais pas ce qu'était le tubeless, une explication plus claire à la livraison aiderait.",
+      "note": 3.0,
+      "date": "2026-10-15",
+      "auteur": "Julie S.",
+      "fictif": true,
+      "pourquoi": "Position allongée, besoin d'ajuster la potence.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G10",
+      "texte": "Déçu : la peinture beige se salit très vite dans la boue et garde les marques.",
+      "note": 1.0,
+      "date": "2026-11-09",
+      "auteur": "Laurent F.",
+      "fictif": true,
+      "pourquoi": "La peinture se salit rapidement dans la boue.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G15",
+      "texte": "Freins très puissants mais sensibles au début, il faut apprendre à doser. Après une sortie on s'habitue et on ne veut plus revenir aux patins.",
+      "note": 4.0,
+      "date": "2026-09-28",
+      "auteur": "Léa N.",
+      "fictif": true,
+      "pourquoi": "Freins puissants mais sensibles au début.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 0
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "G09",
+      "texte": "Vélotaf 15 km par jour plus les sorties du week-end. Garde-boue et porte-bagage montés sans difficulté grâce aux fixations prévues. Les pneus de 45 sont un peu lents sur route lisse, je pense passer plus fin pour la route.",
+      "note": 4.0,
+      "date": "2026-10-27",
+      "auteur": "Claire M.",
+      "fictif": true,
+      "pourquoi": "Pneus 45 mm limitent vitesse sur route lisse.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G01",
+      "texte": "Mon premier vélo à cintre route, je venais du VTC. Les trois premières sorties, la position surprend, puis on s'y fait. Les freins à disque hydrauliques rassurent beaucoup dans les descentes de chemin : on freine fort avec un seul doigt.",
+      "note": 5.0,
+      "date": "2026-10-12",
+      "auteur": "Inès B.",
+      "fictif": true,
+      "pourquoi": "Freins hydrauliques offrent puissance avec un doigt.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G15",
+      "texte": "Freins très puissants mais sensibles au début, il faut apprendre à doser. Après une sortie on s'habitue et on ne veut plus revenir aux patins.",
+      "note": 4.0,
+      "date": "2026-09-28",
+      "auteur": "Léa N.",
+      "fictif": true,
+      "pourquoi": "Nécessite apprentissage du dosage des freins.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G03",
+      "texte": "Monté en tubeless dès la réception avec les Touareg 45, 2,4 bars à l'avant pour 72 kg. Le mono plateau 40 avec la cassette 11/44 suffit partout, sauf chargé dans des rampes à plus de 12 % : là il manque un rapport. Sur terrain roulant, rien à redire.",
+      "note": 4.0,
+      "date": "2026-09-21",
+      "auteur": "Romain L.",
+      "fictif": true,
+      "pourquoi": "Manque de rapport pour rampes >12 %.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G08",
+      "texte": "Je viens d'un gravel en 2x10 : le 1x12 simplifie vraiment la vie. Seul défaut, les écarts entre pignons sont grands sur le plat en groupe vers 28-30 km/h, on cherche le bon rapport. La fourche carbone filtre bien les vibrations.",
+      "note": 5.0,
+      "date": "2026-09-05",
+      "auteur": "Thomas G.",
+      "fictif": true,
+      "pourquoi": "Écarts de pignons importants sur plat, fourche carbone filtre bien.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "G04",
+      "texte": "Bikepacking de 4 jours, sacoches sur les inserts de fourche et grosse sacoche de selle. Avec moi, on arrivait à 104 kg : proche de la limite de 110 kg, je ne conseille pas d'aller au-delà. Le cadre alu reste ferme sur les longues journées, j'ai fini avec des fourmis dans les mains.",
+      "note": 3.0,
+      "date": "2026-08-30",
+      "auteur": "Hélène P.",
+      "fictif": true,
+      "pourquoi": "Proche de la limite de charge, fatigue des mains.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "Freins très puissants et rassurants",
+     "ids": [
+      "G01",
+      "G15",
+      "G07"
+     ]
+    },
+    {
+     "texte": "Bonne capacité de charge jusqu'à 110 kg",
+     "ids": [
+      "G04",
+      "G14"
+     ]
+    },
+    {
+     "texte": "Transmission 1x12 simplifie le changement de vitesse",
+     "ids": [
+      "G08",
+      "G03"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "Peinture beige se salit rapidement dans la boue",
+     "ids": [
+      "G10"
+     ]
+    },
+    {
+     "texte": "Poids un peu élevé à porter dans les escaliers",
+     "ids": [
+      "G06"
+     ]
+    },
+    {
+     "texte": "Freins nécessitent réglage après quelques centaines de km",
+     "ids": [
+      "G07"
+     ]
+    }
+   ],
+   "desaccords": [
+    {
+     "texte": "Vitesse sur route lisse : certains trouvent les pneus 45 mm lents, d'autres pas de problème",
+     "ids": [
+      "G09",
+      "G08"
+     ]
+    }
+   ]
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "gravel|cyclotourisme|3146b8f29016|43a98c24d1|e8697dfe": {
+  "essentiel": {
+   "debutant": "Vélo gravel SRAM Apex 1x12v, idéal pour le cyclotourisme et les sorties régulières en nature.",
+   "expert": "Gravel à cadre aluminium 6061, fourche carbone, transmission SRAM Apex 12 vitesses, freins hydrauliques 160 mm, poids 10,5 kg."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas dépasser le poids maximal cycliste + équipement de 110 kg",
+    "usage": true
+   },
+   {
+    "texte": "Éviter le jet haute pression lors du lavage",
+    "usage": false
+   },
+   {
+    "texte": "Peinture beige se salit rapidement dans la boue",
+    "usage": true
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Transmission 12 vitesses fiable",
+    "caracteristique": "Transmission SRAM Apex 12 vitesses - Mono plateau 40T - Cassette 11/44",
+    "effet": "Permet de couvrir tous les dénivelés en cyclotourisme sans changer de vitesses, même chargé."
+   },
+   {
+    "titre": "Freins à disque puissants",
+    "caracteristique": "Freins à disque hydrauliques SRAM Apex D1 - 160 mm avant et arrière",
+    "effet": "Assure un freinage sûr sur descentes boueuses ou routes glissantes, même avec un seul doigt."
+   },
+   {
+    "titre": "Légèreté et confort",
+    "caracteristique": "Poids du vélo complet 10,5 kg, cadre aluminium, fourche carbone",
+    "effet": "Facilite le transport et la maniabilité sur longues distances, tout en restant stable."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "Transmission SRAM Apex",
+    "explication": "Ensemble de dérailleur, cassette et manettes 12 vitesses."
+   },
+   {
+    "terme": "Freins à disque hydrauliques",
+    "explication": "Système de freinage utilisant du liquide pour une puissance constante."
+   },
+   {
+    "terme": "Tubeless ready",
+    "explication": "Roue préparée pour être utilisée sans chambre à air."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Cadre et fourche",
+    "lignes": [
+     {
+      "element": "Matériau du cadre",
+      "valeur": "Aluminium 6061",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Cadre léger et résistant."
+     },
+     {
+      "element": "Fourche",
+      "valeur": "Carbone",
+      "condition": "",
+      "compatibilite": "compatible garde-boue et porte-bagage",
+      "implication": "Rigueur et absorption des vibrations."
+     },
+     {
+      "element": "Poids du cadre",
+      "valeur": "1870 g",
+      "condition": "en taille M",
+      "compatibilite": "",
+      "implication": "Contribue à la légèreté globale."
+     }
+    ]
+   },
+   {
+    "groupe": "Transmission",
+    "lignes": [
+     {
+      "element": "Transmission",
+      "valeur": "SRAM Apex 12 vitesses",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Large gamme de rapports pour tous les terrains."
+     },
+     {
+      "element": "Plateau",
+      "valeur": "40 T",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Simplifie le changement de vitesses."
+     },
+     {
+      "element": "Cassette",
+      "valeur": "11‑44 T",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture des pentes modérées à fortes."
+     }
+    ]
+   },
+   {
+    "groupe": "Freinage",
+    "lignes": [
+     {
+      "element": "Type de freins",
+      "valeur": "Freins à disque hydrauliques",
+      "condition": "",
+      "compatibilite": "centerlock",
+      "implication": "Freinage puissant et modulable."
+     },
+     {
+      "element": "Diamètre des disques",
+      "valeur": "160 mm",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Bonne dissipation de chaleur."
+     }
+    ]
+   },
+   {
+    "groupe": "Roues et pneus",
+    "lignes": [
+     {
+      "element": "Jantes",
+      "valeur": "Aluminium 6069",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Robustes pour usage off‑road."
+     },
+     {
+      "element": "Pneus",
+      "valeur": "Hutchinson Touareg 45×700 C",
+      "condition": "Tubeless ready",
+      "compatibilite": "largeur 35‑50 mm",
+      "implication": "Polyvalence sur route et gravier."
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions et charge",
+    "lignes": [
+     {
+      "element": "Taille de roue",
+      "valeur": "700 mm",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Compatibles pneus 35‑50 mm."
+     },
+     {
+      "element": "Charge maximale",
+      "valeur": "110 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Limite à respecter pour sécurité."
+     },
+     {
+      "element": "Poids total",
+      "valeur": "10,5 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Facilite le transport et la maniabilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "Ne pas utiliser de jet haute pression",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve l'étanchéité tubeless et les freins."
+     },
+     {
+      "element": "Sécher",
+      "valeur": "Ne pas sécher en sèche‑linge",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite corrosion et détérioration du cadre."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Valeur de résistance du cadre (norme ISO)"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "G09",
+      "texte": "Vélotaf 15 km par jour plus les sorties du week-end. Garde-boue et porte-bagage montés sans difficulté grâce aux fixations prévues. Les pneus de 45 sont un peu lents sur route lisse, je pense passer plus fin pour la route.",
+      "note": 4.0,
+      "date": "2026-10-27",
+      "auteur": "Claire M.",
+      "fictif": true,
+      "pourquoi": "les fixations permettent d'installer garde‑boue et porte‑bagage facilement",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G01",
+      "texte": "Mon premier vélo à cintre route, je venais du VTC. Les trois premières sorties, la position surprend, puis on s'y fait. Les freins à disque hydrauliques rassurent beaucoup dans les descentes de chemin : on freine fort avec un seul doigt.",
+      "note": 5.0,
+      "date": "2026-10-12",
+      "auteur": "Inès B.",
+      "fictif": true,
+      "pourquoi": "les freins à disque offrent une bonne puissance avec un seul doigt",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G06",
+      "texte": "1,78 m, pris en M sur les conseils du vendeur : bonne position dès le départ. Il est plus lourd que je l'imaginais quand on le porte dans l'escalier, mais une fois dessus on ne le sent pas.",
+      "note": 4.0,
+      "date": "2026-10-03",
+      "auteur": "Sami K.",
+      "fictif": true,
+      "pourquoi": "bonne position dès le départ",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G15",
+      "texte": "Freins très puissants mais sensibles au début, il faut apprendre à doser. Après une sortie on s'habitue et on ne veut plus revenir aux patins.",
+      "note": 4.0,
+      "date": "2026-09-28",
+      "auteur": "Léa N.",
+      "fictif": true,
+      "pourquoi": "freins très puissants, besoin d'apprendre le dosage",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G13",
+      "texte": "Pour une débutante, je trouve la position assez allongée : j'ai fait remonter la potence en magasin. Je ne savais pas ce qu'était le tubeless, une explication plus claire à la livraison aiderait.",
+      "note": 3.0,
+      "date": "2026-10-15",
+      "auteur": "Julie S.",
+      "fictif": true,
+      "pourquoi": "position assez allongée, potence à ajuster",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 1
+      }
+     },
+     {
+      "id": "G03",
+      "texte": "Monté en tubeless dès la réception avec les Touareg 45, 2,4 bars à l'avant pour 72 kg. Le mono plateau 40 avec la cassette 11/44 suffit partout, sauf chargé dans des rampes à plus de 12 % : là il manque un rapport. Sur terrain roulant, rien à redire.",
+      "note": 4.0,
+      "date": "2026-09-21",
+      "auteur": "Romain L.",
+      "fictif": true,
+      "pourquoi": "monté en tubeless, pression recommandée 2,4 bar avant",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "G15",
+      "texte": "Freins très puissants mais sensibles au début, il faut apprendre à doser. Après une sortie on s'habitue et on ne veut plus revenir aux patins.",
+      "note": 4.0,
+      "date": "2026-09-28",
+      "auteur": "Léa N.",
+      "fictif": true,
+      "pourquoi": "freins sensibles au début, nécessitent réglage",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G03",
+      "texte": "Monté en tubeless dès la réception avec les Touareg 45, 2,4 bars à l'avant pour 72 kg. Le mono plateau 40 avec la cassette 11/44 suffit partout, sauf chargé dans des rampes à plus de 12 % : là il manque un rapport. Sur terrain roulant, rien à redire.",
+      "note": 4.0,
+      "date": "2026-09-21",
+      "auteur": "Romain L.",
+      "fictif": true,
+      "pourquoi": "manque de rapport pour fortes montées >12 %",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G08",
+      "texte": "Je viens d'un gravel en 2x10 : le 1x12 simplifie vraiment la vie. Seul défaut, les écarts entre pignons sont grands sur le plat en groupe vers 28-30 km/h, on cherche le bon rapport. La fourche carbone filtre bien les vibrations.",
+      "note": 5.0,
+      "date": "2026-09-05",
+      "auteur": "Thomas G.",
+      "fictif": true,
+      "pourquoi": "écarts entre pignons grands, fourche carbone filtre bien les vibrations",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G12",
+      "texte": "Passé en pneus de 50, comme annoncé c'est accepté. Par temps sec aucun problème ; dans la boue collante, la marge à l'arrière devient faible et ça bourre un peu.",
+      "note": 4.0,
+      "date": "2026-08-11",
+      "auteur": "Yanis C.",
+      "fictif": true,
+      "pourquoi": "dans la boue, la marge arrière diminue",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G07",
+      "texte": "Freins à régler après 200 km, le disque arrière frottait. L'atelier du magasin l'a réglé gratuitement et depuis plus aucun souci, mais c'est décevant sur un vélo neuf.",
+      "note": 2.0,
+      "date": "2026-07-14",
+      "auteur": "Paul V.",
+      "fictif": true,
+      "pourquoi": "disque arrière frottait, réglage nécessaire",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G09",
+      "texte": "Vélotaf 15 km par jour plus les sorties du week-end. Garde-boue et porte-bagage montés sans difficulté grâce aux fixations prévues. Les pneus de 45 sont un peu lents sur route lisse, je pense passer plus fin pour la route.",
+      "note": 4.0,
+      "date": "2026-10-27",
+      "auteur": "Claire M.",
+      "fictif": true,
+      "pourquoi": "les pneus 45 mm sont un peu lents sur route lisse",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "Freins très puissants",
+     "ids": [
+      "G01",
+      "G15"
+     ]
+    },
+    {
+     "texte": "Position adaptée dès le départ",
+     "ids": [
+      "G06",
+      "G01"
+     ]
+    },
+    {
+     "texte": "Transmission 1x12 simplifie l'usage",
+     "ids": [
+      "G08"
+     ]
+    },
+    {
+     "texte": "Cadre aluminium ferme",
+     "ids": [
+      "G04"
+     ]
+    },
+    {
+     "texte": "Fiabilité sur kilométrage élevé",
+     "ids": [
+      "G14"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "Peinture beige se salit rapidement",
+     "ids": [
+      "G10"
+     ]
+    },
+    {
+     "texte": "Poids du vélo perçu comme lourd à porter",
+     "ids": [
+      "G06"
+     ]
+    },
+    {
+     "texte": "Freins sensibles au début, besoin de réglage",
+     "ids": [
+      "G07",
+      "G15"
+     ]
+    },
+    {
+     "texte": "Manque de rapport en forte montée",
+     "ids": [
+      "G03"
+     ]
+    },
+    {
+     "texte": "Pneus 45 mm lents sur route lisse",
+     "ids": [
+      "G09"
+     ]
+    }
+   ],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "gravel|gravel|3146b8f29016|43a98c24d1|e8697dfe": {
+  "essentiel": {
+   "debutant": "Le GRVL AF est un vélo gravel en aluminium et carbone, idéal pour les sorties régulières et les premières aventures en bikepacking.",
+   "expert": "Vélo gravel 1x12 avec cadre aluminium 6061, fourche carbone, freins à disque hydrauliques 160 mm, poids 10,5 kg, charge maximale 110 kg."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas dépasser le poids maximal cycliste + équipement de 110 kg",
+    "usage": true
+   },
+   {
+    "texte": "Ne pas laver à jet haute pression",
+    "usage": false
+   },
+   {
+    "texte": "Kit tubeless non fourni",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Transmission simple et efficace",
+    "caracteristique": "Transmission SRAM Apex 12 vitesses - Mono plateau 40T - Cassette 11/44",
+    "effet": "Vous changez de vitesse rapidement sur tous les terrains sans vous soucier d’un dérailleur avant, idéal pour les longues sorties gravel."
+   },
+   {
+    "titre": "Freinage puissant et précis",
+    "caracteristique": "Freins à disque hydrauliques SRAM Apex D1 - 160 mm avant et arrière",
+    "effet": "Vous pouvez ralentir en toute sécurité sur des descentes boueuses ou des chemins abrupts avec un seul doigt."
+   },
+   {
+    "titre": "Confort sur routes variées",
+    "caracteristique": "Fourche carbone, pneus Hutchinson Touareg 45‑700C tubeless ready",
+    "effet": "La fourche absorbe les vibrations et les pneus larges offrent adhérence et stabilité sur gravier ou route."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "Mono plateau",
+    "explication": "Unique plateau à l'avant, simplifie le changement de vitesse."
+   },
+   {
+    "terme": "Tubeless ready",
+    "explication": "Jantes compatibles tubeless, nécessite kit séparé pour installer."
+   },
+   {
+    "terme": "Freins à disque hydrauliques",
+    "explication": "Freins à disque actionnés par fluide, plus puissants que mécaniques."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Géométrie et taille",
+    "lignes": [
+     {
+      "element": "Taille de cadre",
+      "valeur": "XS, S, M, L, XL, XXL",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choisissez selon votre taille de corps pour une position confortable"
+     },
+     {
+      "element": "Taille de roue",
+      "valeur": "700 mm",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Roues standards pour gravier et route"
+     },
+     {
+      "element": "Charge maximale",
+      "valeur": "110 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Limite de poids total utilisateur + chargement"
+     }
+    ]
+   },
+   {
+    "groupe": "Poids et matériaux",
+    "lignes": [
+     {
+      "element": "Poids (mesure)",
+      "valeur": "10,5 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Vélo relativement léger pour le gravel"
+     },
+     {
+      "element": "Poids communiqué",
+      "valeur": "11,3 kg",
+      "condition": "Valeur fournie",
+      "compatibilite": "",
+      "implication": "Poids officiel indiqué"
+     },
+     {
+      "element": "Cadre",
+      "valeur": "Aluminium 6061 100 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Bonne rigidité et résistance"
+     },
+     {
+      "element": "Fourche",
+      "valeur": "Carbone",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Absorption des vibrations"
+     }
+    ]
+   },
+   {
+    "groupe": "Transmission",
+    "lignes": [
+     {
+      "element": "Vitesses",
+      "valeur": "12",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Large gamme de rapports pour tous les terrains"
+     },
+     {
+      "element": "Plateau",
+      "valeur": "40 T",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Rapport unique simplifie le pilotage"
+     },
+     {
+      "element": "Cassette",
+      "valeur": "11‑44 T",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture suffisante des pentes modérées"
+     }
+    ]
+   },
+   {
+    "groupe": "Freinage",
+    "lignes": [
+     {
+      "element": "Type de freins",
+      "valeur": "Freins à disque hydrauliques",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Freinage puissant et modulable"
+     },
+     {
+      "element": "Taille des disques",
+      "valeur": "160 mm",
+      "condition": "",
+      "compatibilite": "Centerlock",
+      "implication": "Bon compromis entre puissance et poids"
+     }
+    ]
+   },
+   {
+    "groupe": "Roues et pneus",
+    "lignes": [
+     {
+      "element": "Jantes",
+      "valeur": "Aluminium 6069",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légères et robustes"
+     },
+     {
+      "element": "Pneus",
+      "valeur": "Hutchinson Touareg 45 x 700 C",
+      "condition": "Tubeless ready",
+      "compatibilite": "Largeur 35‑50 mm",
+      "implication": "Bonne adhérence sur gravier et route"
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "Ne pas utiliser de jet haute pression",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve l'étanchéité et les composants"
+     },
+     {
+      "element": "Lubrification",
+      "valeur": "Lubrifier transmission après lavage",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure bon fonctionnement et durabilité"
+     },
+     {
+      "element": "Stockage",
+      "valeur": "Endroit sec et tempéré",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite corrosion et détérioration"
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Valeur exacte du débattement de fourche",
+   "Indice de dureté du cadre",
+   "Compatibilité avec systèmes de transmission électroniques"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "G09",
+      "texte": "Vélotaf 15 km par jour plus les sorties du week-end. Garde-boue et porte-bagage montés sans difficulté grâce aux fixations prévues. Les pneus de 45 sont un peu lents sur route lisse, je pense passer plus fin pour la route.",
+      "note": 4.0,
+      "date": "2026-10-27",
+      "auteur": "Claire M.",
+      "fictif": true,
+      "pourquoi": "Fixations pour garde-boue et porte-bagage faciles",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G01",
+      "texte": "Mon premier vélo à cintre route, je venais du VTC. Les trois premières sorties, la position surprend, puis on s'y fait. Les freins à disque hydrauliques rassurent beaucoup dans les descentes de chemin : on freine fort avec un seul doigt.",
+      "note": 5.0,
+      "date": "2026-10-12",
+      "auteur": "Inès B.",
+      "fictif": true,
+      "pourquoi": "Première expérience cintre route, position s'habitue",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G13",
+      "texte": "Pour une débutante, je trouve la position assez allongée : j'ai fait remonter la potence en magasin. Je ne savais pas ce qu'était le tubeless, une explication plus claire à la livraison aiderait.",
+      "note": 3.0,
+      "date": "2026-10-15",
+      "auteur": "Julie S.",
+      "fictif": true,
+      "pourquoi": "Position allongée pour débutante, potence ajustée",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 1
+      }
+     },
+     {
+      "id": "G06",
+      "texte": "1,78 m, pris en M sur les conseils du vendeur : bonne position dès le départ. Il est plus lourd que je l'imaginais quand on le porte dans l'escalier, mais une fois dessus on ne le sent pas.",
+      "note": 4.0,
+      "date": "2026-10-03",
+      "auteur": "Sami K.",
+      "fictif": true,
+      "pourquoi": "Bonne taille M pour 1,78 m, position correcte",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 1
+      }
+     },
+     {
+      "id": "G03",
+      "texte": "Monté en tubeless dès la réception avec les Touareg 45, 2,4 bars à l'avant pour 72 kg. Le mono plateau 40 avec la cassette 11/44 suffit partout, sauf chargé dans des rampes à plus de 12 % : là il manque un rapport. Sur terrain roulant, rien à redire.",
+      "note": 4.0,
+      "date": "2026-09-21",
+      "auteur": "Romain L.",
+      "fictif": true,
+      "pourquoi": "Montage tubeless facile, pression adaptée",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G04",
+      "texte": "Bikepacking de 4 jours, sacoches sur les inserts de fourche et grosse sacoche de selle. Avec moi, on arrivait à 104 kg : proche de la limite de 110 kg, je ne conseille pas d'aller au-delà. Le cadre alu reste ferme sur les longues journées, j'ai fini avec des fourmis dans les mains.",
+      "note": 3.0,
+      "date": "2026-08-30",
+      "auteur": "Hélène P.",
+      "fictif": true,
+      "pourquoi": "Charge proche de la limite 110 kg, prudence",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "G03",
+      "texte": "Monté en tubeless dès la réception avec les Touareg 45, 2,4 bars à l'avant pour 72 kg. Le mono plateau 40 avec la cassette 11/44 suffit partout, sauf chargé dans des rampes à plus de 12 % : là il manque un rapport. Sur terrain roulant, rien à redire.",
+      "note": 4.0,
+      "date": "2026-09-21",
+      "auteur": "Romain L.",
+      "fictif": true,
+      "pourquoi": "Manque de rapport en forte pente >12 %",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G04",
+      "texte": "Bikepacking de 4 jours, sacoches sur les inserts de fourche et grosse sacoche de selle. Avec moi, on arrivait à 104 kg : proche de la limite de 110 kg, je ne conseille pas d'aller au-delà. Le cadre alu reste ferme sur les longues journées, j'ai fini avec des fourmis dans les mains.",
+      "note": 3.0,
+      "date": "2026-08-30",
+      "auteur": "Hélène P.",
+      "fictif": true,
+      "pourquoi": "Cadre alu ferme mais fatigue aux mains sur longues journées",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G14",
+      "texte": "Environ 1000 km par mois depuis 6 mois : aucune casse, seulement la chaîne changée. Vélo fiable.",
+      "note": 5.0,
+      "date": "2026-05-30",
+      "auteur": "Bruno E.",
+      "fictif": true,
+      "pourquoi": "Aucun problème après 1000 km/mois, chaîne changée seulement",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G15",
+      "texte": "Freins très puissants mais sensibles au début, il faut apprendre à doser. Après une sortie on s'habitue et on ne veut plus revenir aux patins.",
+      "note": 4.0,
+      "date": "2026-09-28",
+      "auteur": "Léa N.",
+      "fictif": true,
+      "pourquoi": "Apprendre à doser le freinage hydraulique",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G08",
+      "texte": "Je viens d'un gravel en 2x10 : le 1x12 simplifie vraiment la vie. Seul défaut, les écarts entre pignons sont grands sur le plat en groupe vers 28-30 km/h, on cherche le bon rapport. La fourche carbone filtre bien les vibrations.",
+      "note": 5.0,
+      "date": "2026-09-05",
+      "auteur": "Thomas G.",
+      "fictif": true,
+      "pourquoi": "Écarts de pignons grands à 28‑30 km/h, fourche carbone filtre vibrations",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 2
+      }
+     },
+     {
+      "id": "G09",
+      "texte": "Vélotaf 15 km par jour plus les sorties du week-end. Garde-boue et porte-bagage montés sans difficulté grâce aux fixations prévues. Les pneus de 45 sont un peu lents sur route lisse, je pense passer plus fin pour la route.",
+      "note": 4.0,
+      "date": "2026-10-27",
+      "auteur": "Claire M.",
+      "fictif": true,
+      "pourquoi": "Pneus 45 mm un peu lents sur route lisse",
+      "criteres": {
+       "utilite": 1,
+       "precision": 1,
+       "usage": 2
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "Freins à disque très puissants",
+     "ids": [
+      "G01",
+      "G15",
+      "G14"
+     ]
+    },
+    {
+     "texte": "Bonne capacité de charge et fixations pratiques",
+     "ids": [
+      "G09",
+      "G04"
+     ]
+    },
+    {
+     "texte": "Transmission 1x12 simplifiée",
+     "ids": [
+      "G08",
+      "G03"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "Peinture beige se salit rapidement",
+     "ids": [
+      "G10"
+     ]
+    },
+    {
+     "texte": "Poids plus élevé que prévu pour le transport",
+     "ids": [
+      "G06"
+     ]
+    },
+    {
+     "texte": "Freins nécessitent réglage après quelques centaines de km",
+     "ids": [
+      "G07"
+     ]
+    }
+   ],
+   "desaccords": [
+    {
+     "texte": "Confort de la position pour les débutants",
+     "ids": [
+      "G13",
+      "G01"
+     ]
+    },
+    {
+     "texte": "Performance des pneus 45 mm sur route lisse",
+     "ids": [
+      "G09",
+      "G08"
+     ]
+    }
+   ]
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|-|39211d60bc84|3fb9ba1e0c|e8697dfe": {
+  "essentiel": {
+   "debutant": "Ces chaussettes de sport hautes rs 100 sont conçues pour les joueurs de tennis débutants, offrant confort et protection grâce à des renforts au talon et à la pointe.",
+   "expert": "Produit Artengo en coton avec élasthanne, tige haute mi-mollet, bouclette renforcée aux zones de frottement, poids 0.112 kg, intensité faible, testés pour abrasion, UV et lavages répétés."
+  },
+  "limites": [
+   {
+    "texte": "Sécher en température basse uniquement, sinon risque de rétrécissement.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Renforts anti-frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après plusieurs entraînements, évitant les ampoules."
+   },
+   {
+    "titre": "Confort anti-irritation",
+    "caracteristique": "bouclette, réduction des irritations",
+    "effet": "Les zones de bouclette amortissent les frottements, limitant les rougeurs lors de séances prolongées."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "La chaussette épouse le pied, assurant un maintien stable sans glissement dans la chaussure."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais qui renforce la résistance et le confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique offrant élasticité et maintien du vêtement."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Caractéristiques",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure douceur et respirabilité."
+     },
+     {
+      "element": "Élasticité",
+      "valeur": "1 % élasthanne",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Permet à la chaussette de bien épouser le pied."
+     },
+     {
+      "element": "Type de tige",
+      "valeur": "tige haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre jusqu'au mi‑mollet, limitant les frottements de la tige."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légère, adaptée aux entraînements à intensité faible."
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Produit léger, peu perceptible lors du jeu."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat, max 40 °C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et la bouclette."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "basse température, sèche‑linge possible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite le rétrécissement du produit."
+     },
+     {
+      "element": "Nettoyage à sec",
+      "valeur": "non recommandé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Ne pas confier à un pressing."
+     },
+     {
+      "element": "Blanchiment",
+      "valeur": "exclu",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve la couleur des chaussettes."
+     }
+    ]
+   },
+   {
+    "groupe": "Tailles et coloris",
+    "lignes": [
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pointures adultes."
+     },
+     {
+      "element": "Coloris",
+      "valeur": "noir, blanc, blanc ultra, noir fumé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choix de couleurs classiques."
+     }
+    ]
+   },
+   {
+    "groupe": "Prix",
+    "lignes": [
+     {
+      "element": "Prix",
+      "valeur": "3 €, 3,79 €, 3,99 €",
+      "condition": "selon coloris",
+      "compatibilite": "",
+      "implication": "Produit économique, vendu par lot de 3 paires."
+     }
+    ]
+   },
+   {
+    "groupe": "Garantie",
+    "lignes": [
+     {
+      "element": "Durée",
+      "valeur": "1 an",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couverture contre défauts de fabrication."
+     }
+    ]
+   },
+   {
+    "groupe": "Tests",
+    "lignes": [
+     {
+      "element": "Laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement, lavages répétés",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure conformité aux exigences sportives."
+     },
+     {
+      "element": "Terrain",
+      "valeur": "validation en conditions de jeu réelles",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Garantie de performance sur le terrain."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "confirme absence d'ampoules pour cours de tennis",
+      "criteres": {
+       "utilite": 3,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S06",
+      "texte": "Je chausse du 44, prises en 43/46 : taille parfaitement.",
+      "note": 5.0,
+      "date": "2026-10-19",
+      "auteur": "Damien L.",
+      "fictif": true,
+      "pourquoi": "indique que la taille 43/46 convient aux pieds 44",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "signale glissement dans chaussure mais hauteur évite frottements",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S11",
+      "texte": "Mon fils de 10 ans les porte pour le tennis à l'école : confortables, il ne se plaint plus de ses pieds.",
+      "note": 5.0,
+      "date": "2026-09-30",
+      "auteur": "Caroline F.",
+      "fictif": true,
+      "pourquoi": "confirme confort pour enfant au tennis scolaire",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S07",
+      "texte": "Taille un peu petit : je fais du 42, prises en 39/42, c'est serré aux orteils. Prenez la taille au-dessus si vous êtes en haut de la fourchette.",
+      "note": 4.0,
+      "date": "2026-09-02",
+      "auteur": "Mélanie T.",
+      "fictif": true,
+      "pourquoi": "avertit que la taille peut être serrée aux orteils",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S04",
+      "texte": "Pour le padel deux fois par semaine, c'est correct : bon maintien, et la bouclette sous le pied amortit un peu sur le sol dur.",
+      "note": 4.0,
+      "date": "2026-08-25",
+      "auteur": "Sofia M.",
+      "fictif": true,
+      "pourquoi": "signale bon maintien et amorti de la bouclette en padel",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "S03",
+      "texte": "Joueur de club, 4 entraînements par semaine sur terre battue : le coton reste humide après une heure et j'ai des ampoules sur les longs matchs. Pour cette intensité, je préfère des chaussettes techniques.",
+      "note": 3.0,
+      "date": "2026-09-17",
+      "auteur": "Antoine R.",
+      "fictif": true,
+      "pourquoi": "indique que le coton reste humide et cause ampoules en entraînements intensifs",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S12",
+      "texte": "Lavées avant la première utilisation comme indiqué. Elles ont un peu rétréci au sèche-linge à température élevée : à sécher en température basse, comme sur l'étiquette.",
+      "note": 4.0,
+      "date": "2026-08-03",
+      "auteur": "Vincent A.",
+      "fictif": true,
+      "pourquoi": "précise le rétrécissement à haute température du sèche‑linge",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S05",
+      "texte": "Après une vingtaine de lavages à 40 °C, les blanches grisent et la bouclette s'aplatit. Pour 3 paires à ce prix, on ne peut pas exiger beaucoup plus.",
+      "note": 2.0,
+      "date": "2026-07-09",
+      "auteur": "Hugo B.",
+      "fictif": true,
+      "pourquoi": "décrit le grisage et l’aplatissement de la bouclette après lavages",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S10",
+      "texte": "Trou au niveau du gros orteil après 2 mois, à raison de 3 séances par semaine.",
+      "note": 1.0,
+      "date": "2026-06-14",
+      "auteur": "Samuel D.",
+      "fictif": true,
+      "pourquoi": "signale apparition d’un trou au gros orteil après 2 mois",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "valide efficacité du talon renforcé",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "note que la glissance peut affecter stabilité",
+      "criteres": {
+       "utilite": 1,
+       "precision": 1,
+       "usage": 0
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "absence d'ampoules",
+     "ids": [
+      "S01"
+     ]
+    },
+    {
+     "texte": "bon maintien",
+     "ids": [
+      "S04"
+     ]
+    },
+    {
+     "texte": "confort pour enfant",
+     "ids": [
+      "S11"
+     ]
+    },
+    {
+     "texte": "taille précise",
+     "ids": [
+      "S06"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "glissent dans la chaussure",
+     "ids": [
+      "S09"
+     ]
+    },
+    {
+     "texte": "humidité et ampoules en intensité élevée",
+     "ids": [
+      "S03"
+     ]
+    },
+    {
+     "texte": "rétrécissement au sèche‑linge à haute température",
+     "ids": [
+      "S12"
+     ]
+    },
+    {
+     "texte": "grisage et perte de bouclette après lavages",
+     "ids": [
+      "S05"
+     ]
+    },
+    {
+     "texte": "trou au gros orteil après usage",
+     "ids": [
+      "S10"
+     ]
+    }
+   ],
+   "desaccords": []
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|badminton|39211d60bc84|3fb9ba1e0c|e8697dfe": {
+  "essentiel": {
+   "debutant": "Ces chaussettes hautes Artengo sont destinées aux joueurs de tennis débutants, confortables et adaptées aux contraintes du sport.",
+   "expert": "Chaussettes sportives tige haute, coton avec élasthanne, talon et pointe renforcés, bouclette pour amorti, intensité faible."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Température maximale de lavage de 40°C.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Renforts anti-frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de multiples déplacements, évitant les ampoules lors de séances de badminton."
+   },
+   {
+    "titre": "Réduction des irritations",
+    "caracteristique": "renforts bouclettes sur les zones de frottement",
+    "effet": "Les zones sensibles du pied sont protégées, limitant les irritations pendant les matchs intensifs."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "La chaussette épouse le pied, assurant un maintien stable et confortable pendant les déplacements rapides."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour plus de résistance et d'amorti."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibre synthétique offrant élasticité et maintien."
+   },
+   {
+    "terme": "renforts talons",
+    "explication": "Renforts supplémentaires au talon pour éviter l'usure."
+   },
+   {
+    "terme": "renforts pointes",
+    "explication": "Renforts à l'avant du pied pour protéger les orteils."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Nature",
+      "valeur": "chaussettes",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Prix",
+      "valeur": "3, 3,79, 3,99 €",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Taille",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Choisir la gamme correspondant à son pied."
+     },
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite les frottements de la tige."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort léger, adapté aux sports rapides."
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort naturel, respirant."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1,0 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure élasticité et maintien."
+     },
+     {
+      "element": "Polyamide",
+      "valeur": "2,0 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Renforce la durabilité."
+     },
+     {
+      "element": "Polyester",
+      "valeur": "18,0 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Contribue à la résistance à l'usure."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Programme lavage",
+      "valeur": "délicat",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres."
+     },
+     {
+      "element": "Température maximale lavage",
+      "valeur": "40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite le rétrécissement."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche-linge à 60°C max, basse température recommandée",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Prévenir le rétrécissement et la perte de bouclette."
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique pour l'utilisateur."
+     },
+     {
+      "element": "Poids communiqué",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Léger à transporter."
+     }
+    ]
+   },
+   {
+    "groupe": "Sports compatibles",
+    "lignes": [
+     {
+      "element": "Sports",
+      "valeur": "badminton, frescobol, padel, racquetball, speedball, squash, pickleball, tennis, frontenis, chistera, pasaka, pelote à main nue, rebot, xare, pala gomme pleine, jokari",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "Indice de respirabilité",
+   "Épaisseur en millimètres",
+   "Norme de résistance à l'abrasion",
+   "Durée de vie estimée"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Bon amorti mais glisse légèrement dans la chaussure.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 3
+      }
+     },
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "Pas d'ampoule, confort pour cours débutant.",
+      "criteres": {
+       "utilite": 3,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S06",
+      "texte": "Je chausse du 44, prises en 43/46 : taille parfaitement.",
+      "note": 5.0,
+      "date": "2026-10-19",
+      "auteur": "Damien L.",
+      "fictif": true,
+      "pourquoi": "La taille 43/46 convient bien pour un pied 44.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S03",
+      "texte": "Joueur de club, 4 entraînements par semaine sur terre battue : le coton reste humide après une heure et j'ai des ampoules sur les longs matchs. Pour cette intensité, je préfère des chaussettes techniques.",
+      "note": 3.0,
+      "date": "2026-09-17",
+      "auteur": "Antoine R.",
+      "fictif": true,
+      "pourquoi": "Le coton reste humide, cause ampoules.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S12",
+      "texte": "Lavées avant la première utilisation comme indiqué. Elles ont un peu rétréci au sèche-linge à température élevée : à sécher en température basse, comme sur l'étiquette.",
+      "note": 4.0,
+      "date": "2026-08-03",
+      "auteur": "Vincent A.",
+      "fictif": true,
+      "pourquoi": "Sécher à basse température évite rétrécissement.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S11",
+      "texte": "Mon fils de 10 ans les porte pour le tennis à l'école : confortables, il ne se plaint plus de ses pieds.",
+      "note": 5.0,
+      "date": "2026-09-30",
+      "auteur": "Caroline F.",
+      "fictif": true,
+      "pourquoi": "Confort pour enfant, aucune plainte de pieds.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Hauteur mi-mollet évite frottements de la tige.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 3
+      }
+     },
+     {
+      "id": "S03",
+      "texte": "Joueur de club, 4 entraînements par semaine sur terre battue : le coton reste humide après une heure et j'ai des ampoules sur les longs matchs. Pour cette intensité, je préfère des chaussettes techniques.",
+      "note": 3.0,
+      "date": "2026-09-17",
+      "auteur": "Antoine R.",
+      "fictif": true,
+      "pourquoi": "Pour intensité élevée, chaussettes techniques préférables.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S05",
+      "texte": "Après une vingtaine de lavages à 40 °C, les blanches grisent et la bouclette s'aplatit. Pour 3 paires à ce prix, on ne peut pas exiger beaucoup plus.",
+      "note": 2.0,
+      "date": "2026-07-09",
+      "auteur": "Hugo B.",
+      "fictif": true,
+      "pourquoi": "",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S10",
+      "texte": "Trou au niveau du gros orteil après 2 mois, à raison de 3 séances par semaine.",
+      "note": 1.0,
+      "date": "2026-06-14",
+      "auteur": "Samuel D.",
+      "fictif": true,
+      "pourquoi": "Trou au gros orteil après 2 mois d'usage.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "Talon renforcé assure tenue.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S12",
+      "texte": "Lavées avant la première utilisation comme indiqué. Elles ont un peu rétréci au sèche-linge à température élevée : à sécher en température basse, comme sur l'étiquette.",
+      "note": 4.0,
+      "date": "2026-08-03",
+      "auteur": "Vincent A.",
+      "fictif": true,
+      "pourquoi": "Réduction du rétrécissement à 60°C max.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 0
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "Bonne tenue du talon",
+     "ids": [
+      "S01"
+     ]
+    },
+    {
+     "texte": "Taille adaptée",
+     "ids": [
+      "S06"
+     ]
+    },
+    {
+     "texte": "Bon amorti grâce à la bouclette",
+     "ids": [
+      "S04"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "Glissent dans la chaussure",
+     "ids": [
+      "S09"
+     ]
+    },
+    {
+     "texte": "Coton reste humide, ampoules",
+     "ids": [
+      "S03"
+     ]
+    },
+    {
+     "texte": "Grisage après lavages répétés",
+     "ids": [
+      "S05"
+     ]
+    },
+    {
+     "texte": "Trou au gros orteil après usage",
+     "ids": [
+      "S10"
+     ]
+    },
+    {
+     "texte": "Froid en hiver extérieur",
+     "ids": [
+      "S14"
+     ]
+    }
+   ],
+   "desaccords": [
+    {
+     "texte": "Certains clients notent des ampoules, d'autres non",
+     "ids": [
+      "S01",
+      "S03"
+     ]
+    }
+   ]
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|frescobol|39211d60bc84|3fb9ba1e0c|e8697dfe": {
+  "essentiel": {
+   "debutant": "Ces chaussettes hautes Artengo sont conçues pour les joueurs de tennis débutants, offrant confort et protection.",
+   "expert": "Chaussettes sport tige haute en coton avec élasthanne, renforts talon et pointe, bouclette anti‑frottement, intensité faible."
+  },
+  "limites": [
+   {
+    "texte": "Sécher en température basse, sinon rétrécissement au sèche‑linge.",
+    "usage": true
+   },
+   {
+    "texte": "Après de nombreux lavages à 40 °C, le tissu peut griser et la bouclette s’aplatir.",
+    "usage": false
+   },
+   {
+    "texte": "Pas de protection thermique suffisante en hiver sur courts extérieurs durs.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Renforts anti‑frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de multiples déplacements, évitant les ampoules pendant le jeu."
+   },
+   {
+    "titre": "Réduction des irritations",
+    "caracteristique": "renforts bouclettes, coton doux",
+    "effet": "Les zones de frottement sont protégées, le joueur ne ressent plus de gêne même après de longues séances."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "La chaussette épouse le pied, assurant un maintien stable lors des déplacements rapides."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Tissu plus épais placé aux points de frottement pour plus de résistance."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques assurant élasticité et maintien du pied."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Nature",
+      "valeur": "chaussettes",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort doux et respirant."
+     },
+     {
+      "element": "Élasthanne",
+      "valeur": "1 %",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Assure élasticité."
+     },
+     {
+      "element": "Composition",
+      "valeur": "79 % Coton, 1 % Élasthanne, 2 % Polyamide, 18 % Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Tige",
+      "valeur": "haute",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre le mi‑mollet."
+     },
+     {
+      "element": "Hauteur",
+      "valeur": "mi‑mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite les frottements de la tige."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légère, adaptée aux sports de raquette."
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pieds adultes."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, 40 °C max",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve la forme et la couleur."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche‑linge à basse température",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite le rétrécissement."
+     },
+     {
+      "element": "Ne pas nettoyer à sec",
+      "valeur": "non renseigné",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   },
+   {
+    "groupe": "Conditionnement",
+    "lignes": [
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Bon rapport qualité‑prix."
+     },
+     {
+      "element": "Poids",
+      "valeur": "0.112 kg",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Produit léger."
+     }
+    ]
+   },
+   {
+    "groupe": "Sports compatibles",
+    "lignes": [
+     {
+      "element": "Sports",
+      "valeur": "badminton, frescobol, padel, racquetball, speedball, squash, pickleball, tennis, frontenis, chistera, pasaka, pelote à main nue, rebot, xare, pala gomme pleine, jokari",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "Pas d’ampoules, talon renforcé efficace.",
+      "criteres": {
+       "utilite": 3,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S12",
+      "texte": "Lavées avant la première utilisation comme indiqué. Elles ont un peu rétréci au sèche-linge à température élevée : à sécher en température basse, comme sur l'étiquette.",
+      "note": 4.0,
+      "date": "2026-08-03",
+      "auteur": "Vincent A.",
+      "fictif": true,
+      "pourquoi": "Lavage avant usage recommandé.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S06",
+      "texte": "Je chausse du 44, prises en 43/46 : taille parfaitement.",
+      "note": 5.0,
+      "date": "2026-10-19",
+      "auteur": "Damien L.",
+      "fictif": true,
+      "pourquoi": "La taille 43/46 convient aux pieds 44.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Bonne hauteur évite les frottements.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 1
+      }
+     },
+     {
+      "id": "S11",
+      "texte": "Mon fils de 10 ans les porte pour le tennis à l'école : confortables, il ne se plaint plus de ses pieds.",
+      "note": 5.0,
+      "date": "2026-09-30",
+      "auteur": "Caroline F.",
+      "fictif": true,
+      "pourquoi": "Confort pour enfants au tennis.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S07",
+      "texte": "Taille un peu petit : je fais du 42, prises en 39/42, c'est serré aux orteils. Prenez la taille au-dessus si vous êtes en haut de la fourchette.",
+      "note": 4.0,
+      "date": "2026-09-02",
+      "auteur": "Mélanie T.",
+      "fictif": true,
+      "pourquoi": "Taille petite, prévoir une taille au-dessus.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "S03",
+      "texte": "Joueur de club, 4 entraînements par semaine sur terre battue : le coton reste humide après une heure et j'ai des ampoules sur les longs matchs. Pour cette intensité, je préfère des chaussettes techniques.",
+      "note": 3.0,
+      "date": "2026-09-17",
+      "auteur": "Antoine R.",
+      "fictif": true,
+      "pourquoi": "Pas adapté à intensité élevée sur terre battue.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S10",
+      "texte": "Trou au niveau du gros orteil après 2 mois, à raison de 3 séances par semaine.",
+      "note": 1.0,
+      "date": "2026-06-14",
+      "auteur": "Samuel D.",
+      "fictif": true,
+      "pourquoi": "Trou au gros orteil après 2 mois d’usage.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Glisse légèrement dans la chaussure.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 1
+      }
+     },
+     {
+      "id": "S04",
+      "texte": "Pour le padel deux fois par semaine, c'est correct : bon maintien, et la bouclette sous le pied amortit un peu sur le sol dur.",
+      "note": 4.0,
+      "date": "2026-08-25",
+      "auteur": "Sofia M.",
+      "fictif": true,
+      "pourquoi": "Bouclette amortit sur sol dur.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 1,
+       "usage": 1
+      }
+     },
+     {
+      "id": "S12",
+      "texte": "Lavées avant la première utilisation comme indiqué. Elles ont un peu rétréci au sèche-linge à température élevée : à sécher en température basse, comme sur l'étiquette.",
+      "note": 4.0,
+      "date": "2026-08-03",
+      "auteur": "Vincent A.",
+      "fictif": true,
+      "pourquoi": "Sécher à haute température cause rétrécissement.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S05",
+      "texte": "Après une vingtaine de lavages à 40 °C, les blanches grisent et la bouclette s'aplatit. Pour 3 paires à ce prix, on ne peut pas exiger beaucoup plus.",
+      "note": 2.0,
+      "date": "2026-07-09",
+      "auteur": "Hugo B.",
+      "fictif": true,
+      "pourquoi": "Bouclette s’aplatit avec l’usage.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 0
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "Bonne tenue du talon renforcé, aucune ampoule.",
+     "ids": [
+      "S01"
+     ]
+    },
+    {
+     "texte": "Confort pour les enfants au tennis.",
+     "ids": [
+      "S11"
+     ]
+    },
+    {
+     "texte": "Bouclette amortit sur sol dur.",
+     "ids": [
+      "S04"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "Glisse légèrement dans la chaussure pendant les fentes.",
+     "ids": [
+      "S09"
+     ]
+    },
+    {
+     "texte": "Coton reste humide, cause ampoules en intensité élevée.",
+     "ids": [
+      "S03"
+     ]
+    },
+    {
+     "texte": "Grisage et aplatissement de la bouclette après nombreux lavages.",
+     "ids": [
+      "S05"
+     ]
+    },
+    {
+     "texte": "Trou au gros orteil après 2 mois d’usage intensif.",
+     "ids": [
+      "S10"
+     ]
+    }
+   ],
+   "desaccords": [
+    {
+     "texte": "Certains trouvent la taille parfaite, d’autres la jugent petite.",
+     "ids": [
+      "S06",
+      "S07"
+     ]
+    }
+   ]
+  },
+  "model": "openai/gpt-oss-120b"
+ },
+ "socks|padel|39211d60bc84|3fb9ba1e0c|e8697dfe": {
+  "essentiel": {
+   "debutant": "Ces chaussettes hautes Artengo sont conçues pour les joueurs débutants, notamment en tennis ou padel, offrant confort et protection.",
+   "expert": "Produit à tige haute en coton avec élasthanne, renforts talon et pointe, bouclette ciblée, indice de résistance à l'abrasion validé en laboratoire."
+  },
+  "limites": [
+   {
+    "texte": "Ne pas nettoyer à sec.",
+    "usage": false
+   },
+   {
+    "texte": "Sécher à basse température uniquement, sinon rétrécissement.",
+    "usage": false
+   }
+  ],
+  "benefices": [
+   {
+    "titre": "Renforts anti-frottement",
+    "caracteristique": "renforts talons, renforts pointes",
+    "effet": "Le talon et la pointe restent intacts même après de multiples déplacements sur le court."
+   },
+   {
+    "titre": "Réduction des irritations",
+    "caracteristique": "renforts bouclettes sur zones de frottement",
+    "effet": "Les joueurs évitent les ampoules lors de séances prolongées, surtout en padel où les mouvements sont rapides."
+   },
+   {
+    "titre": "Bonne élasticité",
+    "caracteristique": "élasthanne",
+    "effet": "La chaussette épouse le pied, assurant un maintien stable pendant les changements de direction."
+   }
+  ],
+  "termes": [
+   {
+    "terme": "bouclette",
+    "explication": "Zone de tissu plus épais pour plus de résistance et confort."
+   },
+   {
+    "terme": "élasthanne",
+    "explication": "Fibres synthétiques assurant élasticité et maintien du pied."
+   }
+  ],
+  "fiche": [
+   {
+    "groupe": "Général",
+    "lignes": [
+     {
+      "element": "Produit",
+      "valeur": "Chaussettes de sport hautes rs 100",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Chaussure adaptée aux sports de raquette."
+     },
+     {
+      "element": "Marque",
+      "valeur": "DECATHLON",
+      "condition": "",
+      "compatibilite": "",
+      "implication": ""
+     },
+     {
+      "element": "Conditionnement",
+      "valeur": "lot de 3 paires",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Valeur économique pour plusieurs utilisations."
+     }
+    ]
+   },
+   {
+    "groupe": "Matériaux",
+    "lignes": [
+     {
+      "element": "Matière principale",
+      "valeur": "coton",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Confort et respirabilité."
+     },
+     {
+      "element": "Composition",
+      "valeur": "79% Coton, 1% Élasthanne, 2% Polyamide, 18% Polyester",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Allie douceur, élasticité et durabilité."
+     }
+    ]
+   },
+   {
+    "groupe": "Dimensions",
+    "lignes": [
+     {
+      "element": "Hauteur de la chaussette",
+      "valeur": "mi-mollet",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Protège la jambe contre les frottements de la tige."
+     },
+     {
+      "element": "Épaisseur",
+      "valeur": "fine",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Légèreté pour les déplacements rapides."
+     },
+     {
+      "element": "Tailles",
+      "valeur": "35/38, 39/42, 43/46",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Couvre la plupart des pointures adultes."
+     }
+    ]
+   },
+   {
+    "groupe": "Entretien",
+    "lignes": [
+     {
+      "element": "Lavage",
+      "valeur": "programme délicat, max 40°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Préserve les fibres et la bouclette."
+     },
+     {
+      "element": "Séchage",
+      "valeur": "sèche-linge à basse température, max 60°C",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Évite le rétrécissement."
+     },
+     {
+      "element": "Nettoyage à sec",
+      "valeur": "non recommandé",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Prévenir détérioration du tissu."
+     }
+    ]
+   },
+   {
+    "groupe": "Performance",
+    "lignes": [
+     {
+      "element": "Intensité recommandée",
+      "valeur": "faible",
+      "condition": "",
+      "compatibilite": "",
+      "implication": "Convient aux entraînements légers et aux débutants."
+     },
+     {
+      "element": "Tests laboratoire",
+      "valeur": "toxicologie, UV, abrasion, vieillissement, lavages répétés",
+      "condition": "validés en laboratoire",
+      "compatibilite": "",
+      "implication": "Garantie de résistance et de durabilité."
+     }
+    ]
+   }
+  ],
+  "manquants": [
+   "indice de respirabilité"
+  ],
+  "avis": {
+   "classement": {
+    "debutant": [
+     {
+      "id": "S04",
+      "texte": "Pour le padel deux fois par semaine, c'est correct : bon maintien, et la bouclette sous le pied amortit un peu sur le sol dur.",
+      "note": 4.0,
+      "date": "2026-08-25",
+      "auteur": "Sofia M.",
+      "fictif": true,
+      "pourquoi": "Bon maintien, amorti du sol dur.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 3
+      }
+     },
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Glissent légèrement, mais la hauteur évite les frottements.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S06",
+      "texte": "Je chausse du 44, prises en 43/46 : taille parfaitement.",
+      "note": 5.0,
+      "date": "2026-10-19",
+      "auteur": "Damien L.",
+      "fictif": true,
+      "pourquoi": "La taille 43/46 convient à un pied 44.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S07",
+      "texte": "Taille un peu petit : je fais du 42, prises en 39/42, c'est serré aux orteils. Prenez la taille au-dessus si vous êtes en haut de la fourchette.",
+      "note": 4.0,
+      "date": "2026-09-02",
+      "auteur": "Mélanie T.",
+      "fictif": true,
+      "pourquoi": "Taille petite, prévoir une taille au-dessus si vous êtes en haut de fourchette.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S01",
+      "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+      "note": 5.0,
+      "date": "2026-10-04",
+      "auteur": "Martine G.",
+      "fictif": true,
+      "pourquoi": "Pas d'ampoules, talon renforcé tient bien.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S11",
+      "texte": "Mon fils de 10 ans les porte pour le tennis à l'école : confortables, il ne se plaint plus de ses pieds.",
+      "note": 5.0,
+      "date": "2026-09-30",
+      "auteur": "Caroline F.",
+      "fictif": true,
+      "pourquoi": "Confortables pour les enfants, aucune plainte.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 1,
+       "usage": 0
+      }
+     }
+    ],
+    "expert": [
+     {
+      "id": "S04",
+      "texte": "Pour le padel deux fois par semaine, c'est correct : bon maintien, et la bouclette sous le pied amortit un peu sur le sol dur.",
+      "note": 4.0,
+      "date": "2026-08-25",
+      "auteur": "Sofia M.",
+      "fictif": true,
+      "pourquoi": "La bouclette amortit les impacts sur terrain dur.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 3
+      }
+     },
+     {
+      "id": "S09",
+      "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+      "note": 4.0,
+      "date": "2026-10-08",
+      "auteur": "Lina K.",
+      "fictif": true,
+      "pourquoi": "Le glissement peut gêner lors de fentes.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 2,
+       "usage": 2
+      }
+     },
+     {
+      "id": "S03",
+      "texte": "Joueur de club, 4 entraînements par semaine sur terre battue : le coton reste humide après une heure et j'ai des ampoules sur les longs matchs. Pour cette intensité, je préfère des chaussettes techniques.",
+      "note": 3.0,
+      "date": "2026-09-17",
+      "auteur": "Antoine R.",
+      "fictif": true,
+      "pourquoi": "Le coton reste humide, cause des ampoules en intensité élevée.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S12",
+      "texte": "Lavées avant la première utilisation comme indiqué. Elles ont un peu rétréci au sèche-linge à température élevée : à sécher en température basse, comme sur l'étiquette.",
+      "note": 4.0,
+      "date": "2026-08-03",
+      "auteur": "Vincent A.",
+      "fictif": true,
+      "pourquoi": "Rétrécissement au sèche-linge haute température, respecter consigne basse température.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S10",
+      "texte": "Trou au niveau du gros orteil après 2 mois, à raison de 3 séances par semaine.",
+      "note": 1.0,
+      "date": "2026-06-14",
+      "auteur": "Samuel D.",
+      "fictif": true,
+      "pourquoi": "Trou au gros orteil après 2 mois d'usage fréquent.",
+      "criteres": {
+       "utilite": 2,
+       "precision": 2,
+       "usage": 0
+      }
+     },
+     {
+      "id": "S05",
+      "texte": "Après une vingtaine de lavages à 40 °C, les blanches grisent et la bouclette s'aplatit. Pour 3 paires à ce prix, on ne peut pas exiger beaucoup plus.",
+      "note": 2.0,
+      "date": "2026-07-09",
+      "auteur": "Hugo B.",
+      "fictif": true,
+      "pourquoi": "Gris après lavages, bouclette aplatie.",
+      "criteres": {
+       "utilite": 1,
+       "precision": 1,
+       "usage": 0
+      }
+     }
+    ]
+   },
+   "forts": [
+    {
+     "texte": "Bon maintien et amorti",
+     "ids": [
+      "S04",
+      "S01",
+      "S06"
+     ]
+    },
+    {
+     "texte": "Taille correcte selon pointure",
+     "ids": [
+      "S06",
+      "S07"
+     ]
+    }
+   ],
+   "limites": [
+    {
+     "texte": "Glissent dans la chaussure",
+     "ids": [
+      "S09"
+     ]
+    },
+    {
+     "texte": "Rétrécissement au sèche-linge haute température",
+     "ids": [
+      "S12"
+     ]
+    },
+    {
+     "texte": "Gris et perte de bouclette après lavages répétés",
+     "ids": [
+      "S05"
+     ]
+    },
+    {
+     "texte": "Trou au gros orteil après usage intensif",
+     "ids": [
+      "S10"
+     ]
+    }
+   ],
+   "desaccords": [
+    {
+     "texte": "Confort perçu varie selon intensité et conditions climatiques",
+     "ids": [
+      "S03",
+      "S14"
+     ]
+    }
+   ]
+  },
+  "model": "openai/gpt-oss-120b"
+ }
+}

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "S01",
+  "note": 5,
+  "date": "2026-10-04",
+  "auteur": "Martine G.",
+  "texte": "Parfaites pour mes cours de tennis débutant, une fois par semaine. Aucune ampoule, et le talon renforcé tient bien.",
+  "fictif": true
+ },
+ {
+  "id": "S02",
+  "note": 5,
+  "date": "2026-11-12",
+  "auteur": "Eric P.",
+  "texte": "Très bien.",
+  "fictif": true
+ },
+ {
+  "id": "S03",
+  "note": 3,
+  "date": "2026-09-17",
+  "auteur": "Antoine R.",
+  "texte": "Joueur de club, 4 entraînements par semaine sur terre battue : le coton reste humide après une heure et j'ai des ampoules sur les longs matchs. Pour cette intensité, je préfère des chaussettes techniques.",
+  "fictif": true
+ },
+ {
+  "id": "S04",
+  "note": 4,
+  "date": "2026-08-25",
+  "auteur": "Sofia M.",
+  "texte": "Pour le padel deux fois par semaine, c'est correct : bon maintien, et la bouclette sous le pied amortit un peu sur le sol dur.",
+  "fictif": true
+ },
+ {
+  "id": "S05",
+  "note": 2,
+  "date": "2026-07-09",
+  "auteur": "Hugo B.",
+  "texte": "Après une vingtaine de lavages à 40 °C, les blanches grisent et la bouclette s'aplatit. Pour 3 paires à ce prix, on ne peut pas exiger beaucoup plus.",
+  "fictif": true
+ },
+ {
+  "id": "S06",
+  "note": 5,
+  "date": "2026-10-19",
+  "auteur": "Damien L.",
+  "texte": "Je chausse du 44, prises en 43/46 : taille parfaitement.",
+  "fictif": true
+ },
+ {
+  "id": "S07",
+  "note": 4,
+  "date": "2026-09-02",
+  "auteur": "Mélanie T.",
+  "texte": "Taille un peu petit : je fais du 42, prises en 39/42, c'est serré aux orteils. Prenez la taille au-dessus si vous êtes en haut de la fourchette.",
+  "fictif": true
+ },
+ {
+  "id": "S08",
+  "note": 5,
+  "date": "2026-11-25",
+  "auteur": "Olivier N.",
+  "texte": "Livraison rapide.",
+  "fictif": true
+ },
+ {
+  "id": "S09",
+  "note": 4,
+  "date": "2026-10-08",
+  "auteur": "Lina K.",
+  "texte": "Badminton en salle : bon amorti, mais elles glissent un peu dans la chaussure pendant les fentes. La hauteur mi-mollet évite les frottements de la tige.",
+  "fictif": true
+ },
+ {
+  "id": "S10",
+  "note": 1,
+  "date": "2026-06-14",
+  "auteur": "Samuel D.",
+  "texte": "Trou au niveau du gros orteil après 2 mois, à raison de 3 séances par semaine.",
+  "fictif": true
+ },
+ {
+  "id": "S11",
+  "note": 5,
+  "date": "2026-09-30",
+  "auteur": "Caroline F.",
+  "texte": "Mon fils de 10 ans les porte pour le tennis à l'école : confortables, il ne se plaint plus de ses pieds.",
+  "fictif": true
+ },
+ {
+  "id": "S12",
+  "note": 4,
+  "date": "2026-08-03",
+  "auteur": "Vincent A.",
+  "texte": "Lavées avant la première utilisation comme indiqué. Elles ont un peu rétréci au sèche-linge à température élevée : à sécher en température basse, comme sur l'étiquette.",
+  "fictif": true
+ },
+ {
+  "id": "S13",
+  "note": 5,
+  "date": "2026-11-05",
+  "auteur": "Agathe C.",
+  "texte": "Excellentes, comme d'habitude.",
+  "fictif": true
+ },
+ {
+  "id": "S14",
+  "note": 3,
+  "date": "2026-01-20",
+  "auteur": "Nicolas V.",
+  "texte": "Fines et agréables l'été, mais en hiver sur court extérieur en dur, j'ai froid aux pieds.",
+  "fictif": true
+ }
+]
