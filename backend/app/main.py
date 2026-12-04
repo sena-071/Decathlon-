@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import logging
 import time
 import uuid
@@ -93,6 +94,30 @@ class AccessLog:
                                     'ms': int((time.monotonic() - t0) * 1000)})
 
 
+
+# ---------------------------------------------------------------- hébergement
+ON_VERCEL = bool(os.environ.get('VERCEL'))
+
+
+def client_ip(request: Request) -> str:
+    """Adresse du visiteur. Sur Vercel, la plateforme la fournit dans x-real-ip
+    (l'adresse de la connexion est celle du proxy, commune à tout le monde)."""
+    if ON_VERCEL:
+        ip = request.headers.get('x-real-ip') or (request.headers.get('x-forwarded-for') or '').split(',')[0].strip()
+        if ip:
+            return ip
+    return request.client.host if request.client else 'inconnu'
+
+
+def http_client(app: FastAPI) -> httpx.AsyncClient:
+    """Client HTTP partagé, créé au démarrage ; recréé à la demande si l'hébergeur
+    (fonction serverless) n'a pas exécuté le cycle de démarrage."""
+    c = getattr(app.state, 'http', None)
+    if c is None or c.is_closed:
+        c = app.state.http = httpx.AsyncClient(timeout=app.state.http_timeout, transport=app.state.http_transport,
+                                               limits=app.state.http_limits)
+    return c
+
 # ---------------------------------------------------------------- application
 def create_app(settings: Settings | None = None, transport: httpx.AsyncBaseTransport | None = None) -> FastAPI:
     s = settings or load_settings()
@@ -108,9 +133,8 @@ def create_app(settings: Settings | None = None, transport: httpx.AsyncBaseTrans
 
     @asynccontextmanager
     async def lifespan(app: FastAPI):
-        timeout = httpx.Timeout(connect=s.upstream_timeout, read=s.stream_idle_timeout, write=10, pool=5)
-        app.state.http = httpx.AsyncClient(timeout=timeout, transport=transport,
-                                           limits=httpx.Limits(max_connections=s.max_concurrent + 4, max_keepalive_connections=s.max_concurrent))
+        app.state.http = None
+        http_client(app)
         log.info('start', extra={'env': s.env, 'models': s.models, 'site': str(s.site_dir), 'assistant': bool(s.groq_api_key)})
         yield
         await app.state.http.aclose()
@@ -118,6 +142,9 @@ def create_app(settings: Settings | None = None, transport: httpx.AsyncBaseTrans
 
     app = FastAPI(title='Caméléon', lifespan=lifespan, docs_url=None if s.is_prod else '/api/docs', swagger_ui_oauth2_redirect_url=None,
                   redoc_url=None, openapi_url=None if s.is_prod else '/api/openapi.json')
+    app.state.http_timeout = httpx.Timeout(connect=s.upstream_timeout, read=s.stream_idle_timeout, write=10, pool=5)
+    app.state.http_transport = transport
+    app.state.http_limits = httpx.Limits(max_connections=s.max_concurrent + 4, max_keepalive_connections=s.max_concurrent)
 
     # ---- erreurs : toujours du JSON sur /api, jamais de trace interne
     @app.exception_handler(StarletteHTTPException)
@@ -154,11 +181,11 @@ def create_app(settings: Settings | None = None, transport: httpx.AsyncBaseTrans
         if usage and usage not in dict(p.usages):
             return err(400, 'Usage inconnu pour ce produit.')
         headers = {'Cache-Control': 'private, no-cache'}
-        hit = await lecture.get(request.app.state.http, p, usage, generate=False)
+        hit = await lecture.get(http_client(request.app), p, usage, generate=False)
         if hit:
             return JSONResponse(hit, headers=headers)
         # génération : réservée aux pages du site, limitée par adresse
-        ip = request.client.host if request.client else 'inconnu'
+        ip = client_ip(request)
         site = request.headers.get('sec-fetch-site')
         if site not in (None, 'same-origin') or not origin_allowed(request.headers.get('origin'), request.headers.get('referer'), s.allowed_origins, s.is_prod):
             return err(403, 'Origine non autorisée.')
@@ -174,7 +201,7 @@ def create_app(settings: Settings | None = None, transport: httpx.AsyncBaseTrans
             except asyncio.TimeoutError:
                 return err(503, 'Service très sollicité : réessayez dans un instant.', **{'Retry-After': '10'})
             try:
-                return JSONResponse(await lecture.get(request.app.state.http, p, usage), headers=headers)
+                return JSONResponse(await lecture.get(http_client(request.app), p, usage), headers=headers)
             except UpstreamError as e:
                 log.warning('lecture_failed', extra={'product': key, 'status': e.status})
                 return err(e.status, e.message, **({'Retry-After': str(e.retry_after)} if e.retry_after else {}))
@@ -186,7 +213,7 @@ def create_app(settings: Settings | None = None, transport: httpx.AsyncBaseTrans
     # ---- conseiller
     @app.post('/api/chat')
     async def chat(request: Request):
-        ip = request.client.host if request.client else 'inconnu'
+        ip = client_ip(request)
         who = anon(ip)
         rid = uuid.uuid4().hex[:12]
         if not origin_allowed(request.headers.get('origin'), request.headers.get('referer'), s.allowed_origins, s.is_prod):
@@ -238,7 +265,7 @@ def create_app(settings: Settings | None = None, transport: httpx.AsyncBaseTrans
                    [m.model_dump() for m in data.messages[-s.max_turns:]]
         t0 = time.monotonic()
         try:
-            stream = await open_stream(request.app.state.http, s, messages)
+            stream = await open_stream(http_client(request.app), s, messages)
         except UpstreamError as e:
             slots.release(); release()
             log.warning('chat_failed', extra={'rid': rid, 'client': who, 'status': e.status, 'ms': int((time.monotonic() - t0) * 1000)})

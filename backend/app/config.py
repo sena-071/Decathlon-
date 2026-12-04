@@ -66,7 +66,10 @@ class Settings:
 
 def load_settings() -> Settings:
     _load_dotenv(ROOT / '.env')
-    env = os.environ.get('APP_ENV', 'development').lower()
+    on_vercel = bool(os.environ.get('VERCEL'))
+    env = os.environ.get('APP_ENV', 'production' if on_vercel else 'development').lower()
+    # Vercel : les adresses du déploiement (production, branche, aperçu) sont autorisées d'office
+    vercel_origins = ','.join('https://' + os.environ[k] for k in ('VERCEL_PROJECT_PRODUCTION_URL', 'VERCEL_BRANCH_URL', 'VERCEL_URL') if os.environ.get(k))
     s = Settings(
         groq_api_key=os.environ.get('GROQ_API_KEY', '').strip(),
         groq_url=os.environ.get('GROQ_URL', 'https://api.groq.com/openai/v1/chat/completions'),
@@ -74,7 +77,7 @@ def load_settings() -> Settings:
         models=_list('GROQ_MODELS', 'openai/gpt-oss-120b,openai/gpt-oss-20b,qwen/qwen3.8-27b'),
         site_dir=Path(os.environ.get('SITE_DIR', ROOT / 'cameleon')).resolve(),
         env=env,
-        allowed_origins=_list('ALLOWED_ORIGINS', '' if env == 'production' else 'http://localhost:8081,http://127.0.0.1:8081'),
+        allowed_origins=_list('ALLOWED_ORIGINS', '' if env == 'production' else 'http://localhost:8081,http://127.0.0.1:8081') + _list('_VERCEL_ORIGINS', vercel_origins),
         rate_per_min=_int('RATE_PER_MIN', 10),
         rate_burst=_int('RATE_BURST', 4),
         max_concurrent=_int('MAX_CONCURRENT', 8),
@@ -91,7 +94,7 @@ def load_settings() -> Settings:
     )
     if not s.site_dir.joinpath('index.html').is_file():
         raise SystemExit(f'SITE_DIR introuvable ou sans index.html : {s.site_dir}')
-    if s.is_prod and not s.groq_api_key:
+    if s.is_prod and not s.groq_api_key and not on_vercel:   # Vercel : le site reste en ligne, le conseiller répond « indisponible »
         raise SystemExit('GROQ_API_KEY manquante : le conseiller ne peut pas démarrer en production.')
     if s.is_prod and not s.allowed_origins:
         raise SystemExit('ALLOWED_ORIGINS manquante en production (ex. https://cameleon.exemple.fr).')

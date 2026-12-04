@@ -1,0 +1,17 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.bak-*/
+cameleon.bak-*/
+backend.bak-*/
+state/
+deploy/
+backend/tests/
+assets/
+/index.html
+/app.js
+/style.css
+Dockerfile
+docker-compose.yml
+.vscode/
